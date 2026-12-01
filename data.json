@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-01T09:32:13.597Z",
+  "updatedAt": "2026-12-01T09:32:20.322Z",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -151,7 +151,7 @@
     {
       "name": "E.ON",
       "code": "EOAN.DE",
-      "price": 19.15,
+      "price": 19.09,
       "currency": "€",
       "note": "2026年中报后估值",
       "group": "watch_TR",
@@ -1182,7 +1182,7 @@
       "high1": 1500,
       "low2": 970,
       "high2": 1660,
-      "price": 1222,
+      "price": 1213,
       "currency": "€",
       "note": "2026-10-20｜2026年三季报后估值复核",
       "memo": "",
