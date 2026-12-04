@@ -1,0 +1,19 @@
+{
+  "symbol": "BE",
+  "currency": "USD",
+  "price": 218.39,
+  "marketTime": 1796403180,
+  "session": "regular",
+  "source": "Nasdaq last sale",
+  "sourceUrl": "https://api.nasdaq.com/api/quote/BE/info?assetclass=stocks",
+  "timestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
+  "timestampPrecision": "minute",
+  "sourceReportedRealTime": true,
+  "priority": 70,
+  "regularQuote": {
+    "price": 218.385,
+    "marketTime": 1796403198
+  },
+  "observedAt": "2026-12-04T16:53:21.590Z",
+  "marketTimeISO": "2026-12-04T16:53:00.000Z"
+}

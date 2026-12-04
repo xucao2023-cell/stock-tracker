@@ -1,0 +1,210 @@
+{
+  "retrieved_at": "2026-12-04T16:30:04.009562+00:00",
+  "sources": [
+    {
+      "file": "ntt.html",
+      "url": "https://www.nttdata.com/en-us/news/2026/ntt-data-announces-agreement-with-bloom-energy",
+      "status": 200,
+      "ok": true,
+      "bytes": 220567,
+      "sha256": "2cca0e54bd0739d7547d30314d96fae9015956dbfc2f0fe4aa30bba7822210ca"
+    },
+    {
+      "file": "bloom_ntt.html",
+      "url": "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/",
+      "status": 200,
+      "ok": true,
+      "bytes": 191225,
+      "sha256": "5b178fa00ade7397a9c005c4d370ee56a0920ec1ccdc680137d901b192cd204c"
+    },
+    {
+      "file": "oracle.html",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
+      "status": 200,
+      "ok": true,
+      "bytes": 189467,
+      "sha256": "071469388362e5108204ee93e41e01167c62385528c92d20e9158ff73dd89088"
+    },
+    {
+      "file": "brookfield.html",
+      "url": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership/",
+      "status": 200,
+      "ok": true,
+      "bytes": 190428,
+      "sha256": "1ae26d126f13703a6684fab8b8817b0e4061e6788e6867c981c8dd168779830a"
+    },
+    {
+      "file": "aep.html",
+      "url": "https://pr.aep.com/news/releases/read/12314/AEP-Advances-Innovative-Energy-Solution-for-Google-with-702MW-of-Bloom-Fuel-Cells",
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='pr.aep.com', port=443): Max retries exceeded with url: /news/releases/read/12314/AEP-Advances-Innovative-Energy-Solution-for-Google-with-702MW-of-Bloom-Fuel-Cells (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)')))"
+    },
+    {
+      "file": "crc.pdf",
+      "url": "https://crc.gcs-web.com/node/16996/pdf",
+      "status": 403,
+      "ok": false,
+      "bytes": 393,
+      "sha256": null
+    },
+    {
+      "file": "spacex_permit.pdf",
+      "url": "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rH57J6twEXVQ/v0",
+      "status": 200,
+      "ok": true,
+      "bytes": 1401119,
+      "sha256": "793600596c41220c5f091c8716f92b3dee32aab82fbc145daa85fedec196cd00"
+    },
+    {
+      "file": "nebius.pdf",
+      "url": "https://assets.nebius.com/assets/3761257e-0776-4000-a98b-8573cc2def37/20260520%C2%A0Nebius%20and%20Bloom%20Energy%20partner%20to%20power%20AI%20infrastructure%20build-out.pdf?cache-buster=2026-05-21T08%3A47%3A28.895Z",
+      "status": 200,
+      "ok": true,
+      "bytes": 145484,
+      "sha256": "7f90e2bcda191c9a9d3494daa97271d75030e1cc3b03f45877c1ba8151e4eb9a"
+    },
+    {
+      "file": "newsroom.html",
+      "url": "https://www.bloomenergy.com/newsroom/",
+      "status": 200,
+      "ok": true,
+      "bytes": 193360,
+      "sha256": "11bdb2b077e96dca339b957ed7fa98899679e381cec0f4bc351cd0d89decbff2"
+    },
+    {
+      "file": "sec_submissions.json",
+      "url": "https://data.sec.gov/submissions/CIK0001664703.json",
+      "status": 200,
+      "ok": true,
+      "bytes": 157826,
+      "sha256": "e24f5bd64ad9b7112924c3b436d0585088f5dd7fc196fb1431958268a28e43c7"
+    },
+    {
+      "file": "q326_10q.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+      "status": 200,
+      "ok": true,
+      "bytes": 2231490,
+      "sha256": "2aa22b3943370ef9df29c7726a551b7c00b0cd447bcf9d67688f0796a24f841a"
+    },
+    {
+      "file": "damodaran.html",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm",
+      "status": 200,
+      "ok": true,
+      "bytes": 17241,
+      "sha256": "333ede56d19b73066e96ee82c099295281334c4ed4f765869f0d2bf19ce9e626"
+    },
+    {
+      "file": "forecast.html",
+      "url": "https://stockanalysis.com/stocks/be/forecast/",
+      "status": 200,
+      "ok": true,
+      "bytes": 168490,
+      "sha256": "ac48c89205ad1a9e11a690f1d24e144486f566dcea6d96fa27d1edcbc35782b3"
+    },
+    {
+      "file": "history.html",
+      "url": "https://stockanalysis.com/stocks/be/history/",
+      "status": 200,
+      "ok": true,
+      "bytes": 115306,
+      "sha256": "fe50d99937ee8cf32a4c428a55a2568ff18632a2ccb0c77af78efb9d93282c2d"
+    },
+    {
+      "file": "VRT_statistics.html",
+      "url": "https://stockanalysis.com/stocks/vrt/statistics/",
+      "status": 200,
+      "ok": true,
+      "bytes": 129658,
+      "sha256": "2f2e6348f2863654fe47a2a68c801f78f00a3d026a77abd92ecfb406b7ee6f32"
+    },
+    {
+      "file": "CMI_statistics.html",
+      "url": "https://stockanalysis.com/stocks/cmi/statistics/",
+      "status": 200,
+      "ok": true,
+      "bytes": 129549,
+      "sha256": "8eef0a0fe9d0e38015e9056b44a59e9795ff43c60a0d837293eb2a30f83a159c"
+    },
+    {
+      "file": "GEV_statistics.html",
+      "url": "https://stockanalysis.com/stocks/gev/statistics/",
+      "status": 200,
+      "ok": true,
+      "bytes": 127557,
+      "sha256": "c3e8a0b14896c6da97e95eddf145a6da3c116139f2e7063c7955e551148a308b"
+    },
+    {
+      "file": "BE_daily.json",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/BE?range=3y&interval=1d",
+      "status": 200,
+      "ok": true,
+      "bytes": 81053,
+      "sha256": "b0a2bed3687aea0c36d7ad65ab8589567f1ca067a01320e1cdb7209fc6db941a"
+    },
+    {
+      "file": "SPY_daily.json",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?range=3y&interval=1d",
+      "status": 200,
+      "ok": true,
+      "bytes": 81672,
+      "sha256": "e477bceeadeaddc2b0d9afe44dfe29d7a6f75fea1ea72005811d6d467df41e88"
+    },
+    {
+      "file": "XLI_daily.json",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLI?range=3y&interval=1d",
+      "status": 200,
+      "ok": true,
+      "bytes": 84550,
+      "sha256": "d73e6c995d242c531ea86cb5bb1dbe71579e85a59a288b8f3217ae51348430a6"
+    },
+    {
+      "file": "ICLN_daily.json",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/ICLN?range=3y&interval=1d",
+      "status": 200,
+      "ok": true,
+      "bytes": 84267,
+      "sha256": "afd4b51702626c176c47b50c6814f3e5032ab687f2b842a361b81a3afcb57e8a"
+    },
+    {
+      "file": "BE_intraday.json",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/BE?range=5d&interval=1m&includePrePost=true",
+      "status": 200,
+      "ok": true,
+      "bytes": 249700,
+      "sha256": "6009c56ab695947d6e1ae84e0155ab1b50800680cbea39b95ccdcdd74b602f1e"
+    },
+    {
+      "file": "aep_2025_results.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000011/a4q20258kpressreleaseex991.htm",
+      "ok": true,
+      "bytes": 340646,
+      "sha256": "0a1898f6da2b9ea296347e4aa051a57cb666218d104caeb23c9a6b60809528a8"
+    },
+    {
+      "file": "web_verified_notes.md",
+      "url": null,
+      "ok": true,
+      "bytes": 989,
+      "sha256": "15390bb0823ffd184efd6181989ce4557e45679e68d264e0b0aa1349dbfebc4f"
+    }
+  ],
+  "web_only_sources": [
+    {
+      "url": "https://www.crc.com/news-releases/news-release-details/california-resources-corporation-announces-strategic",
+      "local_download": false,
+      "verified_via": "web tool original text"
+    },
+    {
+      "url": "https://pr.aep.com/news/releases/read/12314/AEP-Advances-Innovative-Energy-Solution-for-Google-with-702MW-of-Bloom-Fuel-Cells",
+      "local_download": false,
+      "verified_via": "web tool original text"
+    },
+    {
+      "url": "https://efiling.energy.ca.gov/GetDocument.aspx?tn=273797",
+      "local_download": false,
+      "verified_via": "web tool original text"
+    }
+  ]
+}

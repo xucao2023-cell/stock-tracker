@@ -1,0 +1,1254 @@
+{
+  "asof": "2026-12-05 Asia/Shanghai",
+  "financial_snapshot": "2026-09-30 / disclosed 2026-10-22",
+  "quote": {
+    "price": 218.4,
+    "timestamp": 1796401802,
+    "utc": "2026-12-04T16:30:02+00:00",
+    "source": "Yahoo chart meta, intraday, not Dec 4 close"
+  },
+  "units": "USD million, million shares, USD/share",
+  "assumptions": {
+    "r": 0.16,
+    "asp": 3000.0,
+    "tax": 0.22,
+    "da": 0.015,
+    "capex": 0.05,
+    "nwc": 0.12,
+    "other_revenue": 500.0,
+    "ntt_weights": [
+      0.2,
+      0.4,
+      0.4
+    ],
+    "all_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  "old_result_file": "extracted/revaluation_20261024/results.json",
+  "old_baseline": {
+    "rows": [
+      {
+        "year": "2026Q4",
+        "fcf": 44.97941760000003,
+        "t": 0.07397260273972603,
+        "pv": 44.4882889286084
+      },
+      {
+        "year": 2027,
+        "fcf": 440.72,
+        "t": 1.073972602739726,
+        "pv": 375.7825809424005
+      },
+      {
+        "year": 2028,
+        "fcf": 826.0,
+        "t": 2.0767123287671234,
+        "pv": 606.9030868313519
+      },
+      {
+        "year": 2029,
+        "fcf": 1393.2000000000003,
+        "t": 3.0767123287671234,
+        "pv": 882.4594854444348
+      },
+      {
+        "year": 2030,
+        "fcf": 2158.8,
+        "t": 4.076712328767123,
+        "pv": 1178.788064922138
+      },
+      {
+        "year": 2031,
+        "fcf": 2855.2000000000007,
+        "t": 5.076712328767123,
+        "pv": 1344.0080388552742
+      },
+      {
+        "year": 2032,
+        "fcf": 3591.6000000000004,
+        "t": 6.079452054794521,
+        "pv": 1456.8629804924474
+      },
+      {
+        "year": 2033,
+        "fcf": 4181.400000000001,
+        "t": 7.079452054794521,
+        "pv": 1462.1585583389788
+      },
+      {
+        "year": 2034,
+        "fcf": 4651.2,
+        "t": 8.07945205479452,
+        "pv": 1402.1025556830202
+      },
+      {
+        "year": 2035,
+        "fcf": 5121.0,
+        "t": 9.07945205479452,
+        "pv": 1330.7962030660142
+      },
+      {
+        "year": 2036,
+        "fcf": 5554.2,
+        "t": 10.082191780821917,
+        "pv": 1243.7803890585478
+      }
+    ],
+    "ev": 20903.465662241273,
+    "price": 66.16539120477441,
+    "pvtv": 9575.335429678056,
+    "tvshare": 0.4580740621864608
+  },
+  "old_price": 65.09335404150573,
+  "old_relative": {
+    "bear": {
+      "revenue": 5300,
+      "margin": 0.14,
+      "ebit": 742.0000000000001,
+      "nopat": 578.7600000000001,
+      "multiples": [
+        25,
+        32
+      ],
+      "prices": [
+        58.630907076433424,
+        75.2591975123069
+      ],
+      "midpoint": 66.94505229437016,
+      "upside": [
+        -0.6966843917411618,
+        -0.6106611613434718
+      ],
+      "growth2027": 0.1777777777777778
+    },
+    "base": {
+      "revenue": 6800,
+      "margin": 0.18,
+      "ebit": 1224.0,
+      "nopat": 954.72,
+      "multiples": [
+        25,
+        32
+      ],
+      "prices": [
+        97.20828477228923,
+        124.63824096300232
+      ],
+      "midpoint": 110.92326286764578,
+      "upside": [
+        -0.49711182218163874,
+        -0.35520827230728236
+      ],
+      "growth2027": 0.5111111111111111
+    },
+    "bull": {
+      "revenue": 8500,
+      "margin": 0.24,
+      "ebit": 2040.0,
+      "nopat": 1591.2,
+      "multiples": [
+        32,
+        40
+      ],
+      "prices": [
+        207.71125413349688,
+        257.8985755129562
+      ],
+      "midpoint": 232.80491482322654,
+      "upside": [
+        0.07455382376356368,
+        0.3341881816500578
+      ],
+      "growth2027": 0.8888888888888888
+    }
+  },
+  "current_diagnostic": {
+    "rf": 0.05,
+    "erp": 0.0492,
+    "kd": 0.065,
+    "ke": 0.18209760385604296,
+    "wacc": 0.17679509657934386,
+    "betas": {
+      "SPY": {
+        "beta": 2.6849106474805473,
+        "r2": 0.1803548748334863,
+        "n": 155,
+        "first": [
+          2023,
+          50
+        ],
+        "last": [
+          2026,
+          48
+        ]
+      },
+      "XLI": {
+        "beta": 2.2004971460565987,
+        "r2": 0.14007270389738494,
+        "n": 155,
+        "first": [
+          2023,
+          50
+        ],
+        "last": [
+          2026,
+          48
+        ]
+      },
+      "ICLN": {
+        "beta": 1.7933009409558491,
+        "r2": 0.20889651681466503,
+        "n": 155,
+        "first": [
+          2023,
+          50
+        ],
+        "last": [
+          2026,
+          48
+        ]
+      }
+    },
+    "baseline_at_new_wacc": {
+      "rows": [
+        {
+          "year": "2026Q4",
+          "fcf": 44.97941760000003,
+          "t": 0.07397260273972603,
+          "pv": 44.44100810107446
+        },
+        {
+          "year": 2027,
+          "fcf": 440.72,
+          "t": 1.073972602739726,
+          "pv": 370.02578048418445
+        },
+        {
+          "year": 2028,
+          "fcf": 826.0,
+          "t": 2.0767123287671234,
+          "pv": 589.0534720846549
+        },
+        {
+          "year": 2029,
+          "fcf": 1393.2000000000003,
+          "t": 3.0767123287671234,
+          "pv": 844.2815301219993
+        },
+        {
+          "year": 2030,
+          "fcf": 2158.8,
+          "t": 4.076712328767123,
+          "pv": 1111.6943080303233
+        },
+        {
+          "year": 2031,
+          "fcf": 2855.2000000000007,
+          "t": 5.076712328767123,
+          "pv": 1249.4205865132085
+        },
+        {
+          "year": 2032,
+          "fcf": 3591.6000000000004,
+          "t": 6.079452054794521,
+          "pv": 1334.9516434149464
+        },
+        {
+          "year": 2033,
+          "fcf": 4181.400000000001,
+          "t": 7.079452054794521,
+          "pv": 1320.6825397189189
+        },
+        {
+          "year": 2034,
+          "fcf": 4651.2,
+          "t": 8.07945205479452,
+          "pv": 1248.3629925638113
+        },
+        {
+          "year": 2035,
+          "fcf": 5121.0,
+          "t": 9.07945205479452,
+          "pv": 1167.9649147160574
+        },
+        {
+          "year": 2036,
+          "fcf": 5554.2,
+          "t": 10.082191780821917,
+          "pv": 1075.9745128603001
+        }
+      ],
+      "ev": 17692.59580041142,
+      "price": 55.88597714734283,
+      "pvtv": 7335.742511801941,
+      "tvshare": 0.414622172718791
+    },
+    "implied_r": 0.08028210315763301,
+    "current_ev": 68755.7848744788
+  },
+  "order_cases": {
+    "ntt": {
+      "quantity_gw": 0.9,
+      "asp": 3000.0,
+      "margin": 0.18,
+      "retained_fraction": 1.0,
+      "equipment_revenue": 2700.0,
+      "rows": [
+        {
+          "year": 2027,
+          "equipment_revenue": 540.0,
+          "service_revenue": 0.0,
+          "ebit": 97.2,
+          "tax": 21.384,
+          "da": 8.1,
+          "capex": 27.0,
+          "dnwc": 64.8,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": -7.884,
+          "t": 1.073972602739726,
+          "pv": -6.72234041602352
+        },
+        {
+          "year": 2028,
+          "equipment_revenue": 1080.0,
+          "service_revenue": 0.0,
+          "ebit": 194.4,
+          "tax": 42.768,
+          "da": 16.2,
+          "capex": 54.0,
+          "dnwc": 64.8,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 49.032,
+          "t": 2.0767123287671234,
+          "pv": 36.026237473988914
+        },
+        {
+          "year": 2029,
+          "equipment_revenue": 1080.0,
+          "service_revenue": 0.0,
+          "ebit": 194.4,
+          "tax": 42.768,
+          "da": 16.2,
+          "capex": 54.0,
+          "dnwc": 0.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 113.832,
+          "t": 3.0767123287671234,
+          "pv": 72.1017285006538
+        },
+        {
+          "year": 2030,
+          "equipment_revenue": 0.0,
+          "service_revenue": 0.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": -129.6,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 129.6,
+          "t": 4.076712328767123,
+          "pv": 70.76659867236846
+        }
+      ],
+      "npv": 172.17222423098764,
+      "increment_price": 0.5511994126883337,
+      "total_price": 66.71659061746274,
+      "total_tv_share": 0.45433193914496606,
+      "services": false
+    },
+    "all_incremental": {
+      "quantity_gw": 6.2,
+      "asp": 3000.0,
+      "margin": 0.18,
+      "retained_fraction": 1.0,
+      "equipment_revenue": 18600.0,
+      "rows": [
+        {
+          "year": 2027,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 0.0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": 558.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": -67.88999999999999,
+          "t": 1.073972602739726,
+          "pv": -57.88682024909141
+        },
+        {
+          "year": 2028,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 0.0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": 0.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 490.11,
+          "t": 2.0767123287671234,
+          "pv": 360.10807734493204
+        },
+        {
+          "year": 2029,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 0.0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": 0.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 490.11,
+          "t": 3.0767123287671234,
+          "pv": 310.43799771114834
+        },
+        {
+          "year": 2030,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 0.0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": 0.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 490.11,
+          "t": 4.076712328767123,
+          "pv": 267.61896354409345
+        },
+        {
+          "year": 2031,
+          "equipment_revenue": 0.0,
+          "service_revenue": 0.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": -558.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 558.0,
+          "t": 5.076712328767123,
+          "pv": 262.6633810875745
+        }
+      ],
+      "npv": 1142.9415994386568,
+      "increment_price": 3.6590613913569143,
+      "total_price": 69.82445259613132,
+      "total_tv_share": 0.43432634242956547,
+      "services": false
+    },
+    "all_with_service": {
+      "quantity_gw": 6.2,
+      "asp": 3000.0,
+      "margin": 0.18,
+      "retained_fraction": 1.0,
+      "equipment_revenue": 18600.0,
+      "rows": [
+        {
+          "year": 2027,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": 558.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": -67.88999999999999,
+          "t": 1.073972602739726,
+          "pv": -57.88682024909141
+        },
+        {
+          "year": 2028,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 155.0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": 0.0,
+          "service_ebit": 15.5,
+          "service_dnwc": 7.75,
+          "fcf": 494.45,
+          "t": 2.0767123287671234,
+          "pv": 363.2968901740459
+        },
+        {
+          "year": 2029,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 310.0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": 0.0,
+          "service_ebit": 31.0,
+          "service_dnwc": 7.75,
+          "fcf": 506.53999999999996,
+          "t": 3.0767123287671234,
+          "pv": 320.8448376091185
+        },
+        {
+          "year": 2030,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 465.0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": 0.0,
+          "service_ebit": 46.5,
+          "service_dnwc": 7.75,
+          "fcf": 518.63,
+          "t": 4.076712328767123,
+          "pv": 283.19198356057456
+        },
+        {
+          "year": 2031,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": -558.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 7.75,
+          "fcf": 598.61,
+          "t": 5.076712328767123,
+          "pv": 281.7794382667258
+        },
+        {
+          "year": 2032,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 6.079452054794521,
+          "pv": 19.616297398545147
+        },
+        {
+          "year": 2033,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 7.079452054794521,
+          "pv": 16.91060120564237
+        },
+        {
+          "year": 2034,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 8.07945205479452,
+          "pv": 14.578104487622733
+        },
+        {
+          "year": 2035,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 9.07945205479452,
+          "pv": 12.567331454847187
+        },
+        {
+          "year": 2036,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 10.082191780821917,
+          "pv": 10.829501929147561
+        },
+        {
+          "year": 2037,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 11.082191780821917,
+          "pv": 9.335777525127208
+        },
+        {
+          "year": 2038,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 12.082191780821917,
+          "pv": 8.048084073385526
+        },
+        {
+          "year": 2039,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 13.082191780821917,
+          "pv": 6.938003511539246
+        },
+        {
+          "year": 2040,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 14.084931506849315,
+          "pv": 5.978605934171283
+        },
+        {
+          "year": 2041,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 15.084931506849315,
+          "pv": 5.153970632906278
+        },
+        {
+          "year": 2042,
+          "equipment_revenue": 0.0,
+          "service_revenue": 620.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 62.0,
+          "service_dnwc": 0.0,
+          "fcf": 48.36,
+          "t": 16.084931506849315,
+          "pv": 4.443078131815757
+        },
+        {
+          "year": 2043,
+          "equipment_revenue": 0.0,
+          "service_revenue": 465.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 46.5,
+          "service_dnwc": -7.75,
+          "fcf": 44.02,
+          "t": 17.084931506849315,
+          "pv": 3.486500302375319
+        },
+        {
+          "year": 2044,
+          "equipment_revenue": 0.0,
+          "service_revenue": 310.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 31.0,
+          "service_dnwc": -7.75,
+          "fcf": 31.93,
+          "t": 18.087671232876712,
+          "pv": 2.1792346774331697
+        },
+        {
+          "year": 2045,
+          "equipment_revenue": 0.0,
+          "service_revenue": 155.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 15.5,
+          "service_dnwc": -7.75,
+          "fcf": 19.84,
+          "t": 19.087671232876712,
+          "pv": 1.1673168677244967
+        },
+        {
+          "year": 2046,
+          "equipment_revenue": 0.0,
+          "service_revenue": 0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": 0.0,
+          "service_ebit": 0.0,
+          "service_dnwc": -7.75,
+          "fcf": 7.75,
+          "t": 20.087671232876712,
+          "pv": 0.3930889236680013
+        }
+      ],
+      "npv": 1312.851826417325,
+      "increment_price": 4.2030191507382,
+      "total_price": 70.36841035551261,
+      "total_tv_share": 0.43100461787000716,
+      "services": true
+    },
+    "all_half_increment": {
+      "quantity_gw": 6.2,
+      "asp": 3000.0,
+      "margin": 0.18,
+      "retained_fraction": 0.5,
+      "equipment_revenue": 9300.0,
+      "rows": [
+        {
+          "year": 2027,
+          "equipment_revenue": 2325.0,
+          "service_revenue": 0.0,
+          "ebit": 418.5,
+          "tax": 92.07000000000001,
+          "da": 34.875,
+          "capex": 116.25,
+          "dnwc": 279.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": -33.94499999999999,
+          "t": 1.073972602739726,
+          "pv": -28.943410124545704
+        },
+        {
+          "year": 2028,
+          "equipment_revenue": 2325.0,
+          "service_revenue": 0.0,
+          "ebit": 418.5,
+          "tax": 92.07000000000001,
+          "da": 34.875,
+          "capex": 116.25,
+          "dnwc": 0.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 245.055,
+          "t": 2.0767123287671234,
+          "pv": 180.05403867246602
+        },
+        {
+          "year": 2029,
+          "equipment_revenue": 2325.0,
+          "service_revenue": 0.0,
+          "ebit": 418.5,
+          "tax": 92.07000000000001,
+          "da": 34.875,
+          "capex": 116.25,
+          "dnwc": 0.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 245.055,
+          "t": 3.0767123287671234,
+          "pv": 155.21899885557417
+        },
+        {
+          "year": 2030,
+          "equipment_revenue": 2325.0,
+          "service_revenue": 0.0,
+          "ebit": 418.5,
+          "tax": 92.07000000000001,
+          "da": 34.875,
+          "capex": 116.25,
+          "dnwc": 0.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 245.055,
+          "t": 4.076712328767123,
+          "pv": 133.80948177204672
+        },
+        {
+          "year": 2031,
+          "equipment_revenue": 0.0,
+          "service_revenue": 0.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": -279.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 279.0,
+          "t": 5.076712328767123,
+          "pv": 131.33169054378726
+        }
+      ],
+      "npv": 571.4707997193284,
+      "increment_price": 1.8295306956784572,
+      "total_price": 67.99492190045287,
+      "total_tv_share": 0.44588422632305447,
+      "services": false
+    },
+    "all_staged": {
+      "quantity_gw": 6.2,
+      "asp": 3000.0,
+      "margin": 0.18,
+      "retained_fraction": 1.0,
+      "equipment_revenue": 18600.0,
+      "rows": [
+        {
+          "year": 2027,
+          "equipment_revenue": 1860.0,
+          "service_revenue": 0.0,
+          "ebit": 334.8,
+          "tax": 73.656,
+          "da": 27.9,
+          "capex": 93.0,
+          "dnwc": 223.2,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": -27.156000000000006,
+          "t": 1.073972602739726,
+          "pv": -23.15472809963657
+        },
+        {
+          "year": 2028,
+          "equipment_revenue": 5580.0,
+          "service_revenue": 0.0,
+          "ebit": 1004.4,
+          "tax": 220.968,
+          "da": 83.7,
+          "capex": 279.0,
+          "dnwc": 446.4,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 141.73200000000008,
+          "t": 2.0767123287671234,
+          "pv": 104.137516105062
+        },
+        {
+          "year": 2029,
+          "equipment_revenue": 6510.0,
+          "service_revenue": 0.0,
+          "ebit": 1171.8,
+          "tax": 257.796,
+          "da": 97.64999999999999,
+          "capex": 325.5,
+          "dnwc": 111.6,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 574.5539999999999,
+          "t": 3.0767123287671234,
+          "pv": 363.9252276773195
+        },
+        {
+          "year": 2030,
+          "equipment_revenue": 4650.0,
+          "service_revenue": 0.0,
+          "ebit": 837.0,
+          "tax": 184.14000000000001,
+          "da": 69.75,
+          "capex": 232.5,
+          "dnwc": -223.2,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 713.31,
+          "t": 4.076712328767123,
+          "pv": 389.494772368728
+        },
+        {
+          "year": 2031,
+          "equipment_revenue": 0.0,
+          "service_revenue": 0.0,
+          "ebit": 0.0,
+          "tax": 0.0,
+          "da": 0.0,
+          "capex": 0.0,
+          "dnwc": -558.0,
+          "service_ebit": 0.0,
+          "service_dnwc": 0.0,
+          "fcf": 558.0,
+          "t": 5.076712328767123,
+          "pv": 262.6633810875745
+        }
+      ],
+      "npv": 1097.0661691390474,
+      "increment_price": 3.5121938559521055,
+      "total_price": 69.67758506072651,
+      "total_tv_share": 0.43523199816562325,
+      "services": false
+    }
+  },
+  "platform": {
+    "2GW": {
+      "gw": 2,
+      "revenue": 6500.0,
+      "margin": 0.18,
+      "ebit": 1170.0,
+      "multiples": [
+        25,
+        28.5,
+        32
+      ],
+      "evs": [
+        29250.0,
+        33345.0,
+        37440.0
+      ],
+      "prices": [
+        92.88633789350041,
+        105.9962434258265,
+        119.10614895815262
+      ],
+      "year2028_exit_discounted_prices": [
+        71.3361401609787,
+        80.96863669322583,
+        90.60113322547298
+      ],
+      "interim_pv": 1027.1739567023608,
+      "t2028": 2.0767123287671234,
+      "exit_terminal_shares": [
+        0.9543855256767736,
+        0.959761898330716,
+        0.9640045230817456
+      ]
+    },
+    "3GW": {
+      "gw": 3,
+      "revenue": 9500.0,
+      "margin": 0.22,
+      "ebit": 2090.0,
+      "multiples": [
+        25,
+        28.5,
+        32
+      ],
+      "evs": [
+        52250.0,
+        59565.0,
+        66880.0
+      ],
+      "prices": [
+        166.51950693953228,
+        189.93805613830284,
+        212.63157975893407
+      ],
+      "year2028_exit_discounted_prices": [
+        125.43807428593206,
+        142.64484159567266,
+        159.8516089054133
+      ],
+      "interim_pv": 1027.1739567023608,
+      "t2028": 2.0767123287671234,
+      "exit_terminal_shares": [
+        0.9739413910394455,
+        0.9770681851508933,
+        0.9795249976697439
+      ]
+    },
+    "4GW": {
+      "gw": 4,
+      "revenue": 12500.0,
+      "margin": 0.25,
+      "ebit": 3125.0,
+      "multiples": [
+        25,
+        28.5,
+        32
+      ],
+      "evs": [
+        78125.0,
+        89062.5,
+        100000.0
+      ],
+      "prices": [
+        247.21224329520982,
+        280.84728175034684,
+        314.48232020548386
+      ],
+      "year2028_exit_discounted_prices": [
+        186.3027501765046,
+        211.3578344058843,
+        236.07116208640957
+      ],
+      "interim_pv": 1027.1739567023608,
+      "t2028": 2.0767123287671234,
+      "exit_terminal_shares": [
+        0.9824202785851025,
+        0.9845458275250434,
+        0.986212823172923
+      ]
+    }
+  },
+  "relative_increment": [
+    {
+      "net_increment_fraction": 0.0,
+      "revenue": 6800.0,
+      "ebit": 1224.0,
+      "prices": [
+        97.20828477228922,
+        124.6382409630023
+      ]
+    },
+    {
+      "net_increment_fraction": 0.5,
+      "revenue": 9125.0,
+      "ebit": 1642.5,
+      "prices": [
+        130.70337308290263,
+        167.51195400058748
+      ]
+    },
+    {
+      "net_increment_fraction": 1.0,
+      "revenue": 11450.0,
+      "ebit": 2061.0,
+      "prices": [
+        164.19846139351606,
+        209.7777908961805
+      ]
+    },
+    {
+      "net_increment_fraction": 1.0,
+      "margin": 0.22,
+      "revenue": 11450.0,
+      "ebit": 2519.0,
+      "prices": [
+        200.62291002935143,
+        254.84797362518512
+      ]
+    }
+  ],
+  "exit_sensitivity": {
+    "0.14": [
+      130.05259235899277,
+      147.8921869324072,
+      165.73178150582166
+    ],
+    "0.16": [
+      125.43807428593206,
+      142.64484159567266,
+      159.8516089054133
+    ],
+    "0.18": [
+      121.06161014018825,
+      137.66824879148515,
+      154.27488744278202
+    ]
+  },
+  "required": {
+    "0.18": {
+      "revenue": 13402.687110034854,
+      "gw": 4.300895703344952
+    },
+    "0.22": {
+      "revenue": 10965.834908210336,
+      "gw": 3.488611636070112
+    },
+    "0.25": {
+      "revenue": 9649.934719225095,
+      "gw": 3.0499782397416983
+    }
+  },
+  "sensitivity": [
+    {
+      "r": 0.14,
+      "asp": 2500.0,
+      "order_npv": 1013.3893907375655,
+      "order_increment_price": 3.244307492071073,
+      "total_price": 86.15356735396038
+    },
+    {
+      "r": 0.14,
+      "asp": 3000.0,
+      "order_npv": 1216.0672688850786,
+      "order_increment_price": 3.893168990485293,
+      "total_price": 86.8024288523746
+    },
+    {
+      "r": 0.14,
+      "asp": 3500.0,
+      "order_npv": 1418.7451470325916,
+      "order_increment_price": 4.542030488899485,
+      "total_price": 87.4512903507888
+    },
+    {
+      "r": 0.16,
+      "asp": 2500.0,
+      "order_npv": 952.4513328655473,
+      "order_increment_price": 3.0492178261307714,
+      "total_price": 69.21460903090518
+    },
+    {
+      "r": 0.16,
+      "asp": 3000.0,
+      "order_npv": 1142.9415994386568,
+      "order_increment_price": 3.6590613913569143,
+      "total_price": 69.82445259613132
+    },
+    {
+      "r": 0.16,
+      "asp": 3500.0,
+      "order_npv": 1333.4318660117665,
+      "order_increment_price": 4.268904956583057,
+      "total_price": 70.43429616135747
+    },
+    {
+      "r": 0.18,
+      "asp": 2500.0,
+      "order_npv": 896.4005761145305,
+      "order_increment_price": 2.8697745719131262,
+      "total_price": 57.07965100827824
+    },
+    {
+      "r": 0.18,
+      "asp": 3000.0,
+      "order_npv": 1075.6806913374367,
+      "order_increment_price": 3.4437294862957444,
+      "total_price": 57.65360592266086
+    },
+    {
+      "r": 0.18,
+      "asp": 3500.0,
+      "order_npv": 1254.960806560343,
+      "order_increment_price": 4.0176844006783625,
+      "total_price": 58.22756083704348
+    },
+    {
+      "r": 0.17679509657934386,
+      "asp": 2500.0,
+      "order_npv": 905.0741876163329,
+      "order_increment_price": 2.897542637215359,
+      "total_price": 58.78351978455819
+    },
+    {
+      "r": 0.17679509657934386,
+      "asp": 3000.0,
+      "order_npv": 1086.0890251395997,
+      "order_increment_price": 3.477051164658441,
+      "total_price": 59.36302831200127
+    },
+    {
+      "r": 0.17679509657934386,
+      "asp": 3500.0,
+      "order_npv": 1267.1038626628658,
+      "order_increment_price": 4.0565596921015015,
+      "total_price": 59.94253683944433
+    }
+  ],
+  "recognition": [
+    {
+      "years": 1,
+      "annual_increment": 18600.0,
+      "total_revenue": 25400.0,
+      "extra_gw_per_year": 6.2,
+      "prices": [
+        358.4577304828287,
+        456.8765438056361
+      ]
+    },
+    {
+      "years": 2,
+      "annual_increment": 9300.0,
+      "total_revenue": 16100.0,
+      "extra_gw_per_year": 3.1,
+      "prices": [
+        229.76046334248727,
+        292.14404186599904
+      ]
+    },
+    {
+      "years": 4,
+      "annual_increment": 4650.0,
+      "total_revenue": 11450.0,
+      "extra_gw_per_year": 1.55,
+      "prices": [
+        164.19846139351606,
+        209.7777908961805
+      ]
+    }
+  ],
+  "validation": {
+    "capacity_total": true,
+    "increment_total": true,
+    "q3_revenue_table_matches_original": true,
+    "schedules_sum_one": true,
+    "old_price_replicates": true,
+    "no_order_terminal": true,
+    "working_capital_recovered": true,
+    "revenue_total": true
+  },
+  "price_to_old_bear": 3.724997802187943,
+  "other_revenue_annualized_q3": 648.908,
+  "gw_at_full_increment": 3.65,
+  "old_forecast_sum_2027_2030": 48800,
+  "old_forecast_total": 229800
+}

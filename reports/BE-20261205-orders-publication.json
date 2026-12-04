@@ -1,0 +1,87 @@
+{
+  "site": "https://xucao2023-cell.github.io/stock-tracker/",
+  "date": "2026-12-05",
+  "code": "BE.US",
+  "group": "watch_T212",
+  "displayCurrency": "USD",
+  "H": [
+    97,
+    125
+  ],
+  "Z": [
+    59,
+    258
+  ],
+  "exactH": [
+    97.20828477228923,
+    124.63824096300232
+  ],
+  "exactZ": [
+    58.630907076433424,
+    257.8985755129562
+  ],
+  "center": 110.92326286764578,
+  "rangesAsOf": "2026-10-24",
+  "baselineChanged": false,
+  "conditionalCases": [
+    {
+      "net_increment_fraction": 0.0,
+      "revenue": 6800.0,
+      "ebit": 1224.0,
+      "prices": [
+        97.20828477228922,
+        124.6382409630023
+      ]
+    },
+    {
+      "net_increment_fraction": 0.5,
+      "revenue": 9125.0,
+      "ebit": 1642.5,
+      "prices": [
+        130.70337308290263,
+        167.51195400058748
+      ]
+    },
+    {
+      "net_increment_fraction": 1.0,
+      "revenue": 11450.0,
+      "ebit": 2061.0,
+      "prices": [
+        164.19846139351606,
+        209.7777908961805
+      ]
+    },
+    {
+      "net_increment_fraction": 1.0,
+      "margin": 0.22,
+      "revenue": 11450.0,
+      "ebit": 2519.0,
+      "prices": [
+        200.62291002935143,
+        254.84797362518512
+      ]
+    }
+  ],
+  "checklistFullyPassed": false,
+  "quote": {
+    "symbol": "BE",
+    "currency": "USD",
+    "price": 218.39,
+    "marketTime": 1796403180,
+    "session": "regular",
+    "source": "Nasdaq last sale",
+    "sourceUrl": "https://api.nasdaq.com/api/quote/BE/info?assetclass=stocks",
+    "timestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
+    "timestampPrecision": "minute",
+    "sourceReportedRealTime": true,
+    "priority": 70,
+    "regularQuote": {
+      "price": 218.385,
+      "marketTime": 1796403198
+    },
+    "observedAt": "2026-12-04T16:53:21.590Z",
+    "marketTimeISO": "2026-12-04T16:53:00.000Z"
+  },
+  "ordinarySharesPerSecurity": 1,
+  "fx": 1
+}
