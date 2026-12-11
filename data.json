@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-11T00:35:20.484Z",
+  "updatedAt": "2026-12-11T00:35:30.420Z",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -1182,7 +1182,7 @@
       "high1": 1500,
       "low2": 970,
       "high2": 1660,
-      "price": 1190,
+      "price": 1185,
       "currency": "€",
       "note": "2026-10-20｜2026年三季报后估值复核",
       "memo": "",
