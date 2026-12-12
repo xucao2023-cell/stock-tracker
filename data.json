@@ -1,12 +1,12 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-11T10:35:20.378Z",
+  "updatedAt": "2026-12-12T00:47:00.127Z",
   "stocks": [
     {
       "name": "腾讯控股",
       "code": "00700.HK",
-      "price": 40.84,
+      "price": 40.97,
       "currency": "€",
       "note": "2026-11-18｜2026年三季报后重估",
       "group": "Trade Republic",
@@ -18,7 +18,7 @@
       "priceSource": "Tencent Hong Kong ordinary-share quote; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://qt.gtimg.cn/q=hk00700",
       "priceAsOf": "2026-12-11T08:08:42.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.568Z",
+      "priceObservedAt": "2026-12-12T00:47:00.126Z",
       "priceSession": "regular",
       "priceTimestampType": "Reported Hong Kong exchange quote time, Asia/Hong_Kong",
       "priceTimestampPrecision": "second",
@@ -31,8 +31,8 @@
       "priceFx": {
         "from": "HKD",
         "to": "EUR",
-        "rate": 0.11764,
-        "date": "2026-12-10",
+        "rate": 0.11799,
+        "date": "2026-12-11",
         "source": "https://api.frankfurter.app/latest?from=HKD&to=EUR"
       },
       "security": {
@@ -131,7 +131,7 @@
       "priceSource": "Tencent Hong Kong ordinary-share quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=hk01810",
       "priceAsOf": "2026-12-11T08:08:40.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
+      "priceObservedAt": "2026-12-12T00:47:00.126Z",
       "priceSession": "regular",
       "priceTimestampType": "Reported Hong Kong exchange quote time, Asia/Hong_Kong",
       "priceTimestampPrecision": "second",
@@ -151,7 +151,7 @@
     {
       "name": "E.ON",
       "code": "EOAN.DE",
-      "price": 19.38,
+      "price": 19.25,
       "currency": "€",
       "note": "2026年中报后估值",
       "group": "watch_TR",
@@ -164,7 +164,7 @@
     {
       "name": "BMW",
       "code": "BMW.DE",
-      "price": 56.22,
+      "price": 57.28,
       "currency": "€",
       "note": "2026-11-04｜2026年中报及11月盈利预警复核",
       "group": "Trade Republic",
@@ -211,8 +211,8 @@
         }
       },
       "valuationCaveat": "低至中低置信：22亿欧元费用代理按100%付现、30%税盾和假设日期折现；裁员增量节约未重复加。历史连续分位、完整Q3与现金拆分未验证。",
-      "priceAsOf": "2026-12-11T10:34:04.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
+      "priceAsOf": "2026-12-11T21:00:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.126Z",
       "priceTimestampType": "quote-page-refresh; last-trade timestamp not separately supplied",
       "priceSource": "Tradegate BSX",
       "priceSourceUrl": "https://www.tradegatebsx.com/orderbuch.php?isin=DE0005190003",
@@ -220,7 +220,7 @@
         "symbol": "BMW.DE",
         "isin": "DE0005190003",
         "currency": "EUR",
-        "price": 56.22
+        "price": 57.28
       },
       "priceFx": {
         "from": "EUR",
@@ -233,7 +233,7 @@
     {
       "name": "Airbus",
       "code": "AIR.PA",
-      "price": 200,
+      "price": 203,
       "currency": "€",
       "note": "2026-10-13｜2026年中报后重估",
       "group": "Trade Republic",
@@ -247,7 +247,7 @@
     {
       "name": "美光科技",
       "code": "MU.US",
-      "price": 669.03,
+      "price": 705.86,
       "currency": "€",
       "note": "2026-11-19｜2026财年年报后修正",
       "group": "Trade Republic",
@@ -259,27 +259,27 @@
       "valuationDate": "2026-11-19",
       "priceSource": "Nasdaq last sale; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/MU/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:45:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.126Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "MU",
         "currency": "USD",
-        "price": 726.24
+        "price": 763.7478
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.92123,
-        "date": "2026-12-10",
+        "rate": 0.92421,
+        "date": "2026-12-11",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 709.77,
+        "price": 756.75,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:00.000Z"
+        "asOf": "2026-12-11T21:00:01.000Z"
       },
       "valuationCenter": 732.75,
       "valuationCurrency": "EUR",
@@ -438,7 +438,7 @@
     {
       "name": "Apple",
       "code": "AAPL.US",
-      "price": 315.06,
+      "price": 313.58,
       "currency": "€",
       "note": "2026-11-03｜2026财年四季报快报后复核",
       "group": "watch_TR",
@@ -498,33 +498,33 @@
       "valuationCaveat": "FY2026Q4未经审计三表快报初评；新10-K、正式指引及财报后共识未全部验证。H为既有美元PE主锚的欧元换算；Z下沿为单倍数压力，严格牛档未验证，上沿留空。个人备注与现价保留。",
       "priceSource": "Nasdaq last sale; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/AAPL/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:45:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.126Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "AAPL",
         "currency": "USD",
-        "price": 342
+        "price": 339.2985
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.92123,
-        "date": "2026-12-10",
+        "rate": 0.92421,
+        "date": "2026-12-11",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 341.43,
+        "price": 338.65,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:01.000Z"
+        "asOf": "2026-12-11T21:00:01.000Z"
       }
     },
     {
       "name": "onsemi",
       "code": "ON.US",
-      "price": 63.42,
+      "price": 63.8,
       "currency": "$",
       "note": "2026-11-03｜2026年三季报后重估",
       "group": "watch_T212",
@@ -572,15 +572,15 @@
       "valuationCaveat": "H为报告取整后的58–73美元/股合理判断带；Z为已列示熊/牛情景外沿。主锚65.19美元/股，DCF57.12美元/股。Q3完整10-Q中的RPO/采购承诺及两笔收购融资、经济回报尚未全部核验，情景不是股价底线。",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/ON/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:31:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:45:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.126Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "ON",
         "currency": "USD",
-        "price": 63.4225
+        "price": 63.8
       },
       "priceFx": {
         "from": "USD",
@@ -590,15 +590,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 61.67,
+        "price": 63.77,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:00.000Z"
+        "asOf": "2026-12-11T21:00:00.000Z"
       }
     },
     {
       "name": "Vertiv",
       "code": "VRT.US",
-      "price": 171.95,
+      "price": 173.1,
       "currency": "$",
       "note": "2026-10-28｜2026年三季报后估值更新",
       "group": "Trading 212",
@@ -632,15 +632,15 @@
       "valuationCaveat": "仅补齐2026-10-28已采用指引映射下的压力端点；22.23%利润率是自建桥接，非公司2027指引。原22%压力值180.30美元/股统一为22.23%后为182.04美元/股；不混用两套利润。Z上限仍缺可靠牛档；并购、产品利润、历史同期限倍数等缺项沿用原报告。",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/VRT/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.126Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "VRT",
         "currency": "USD",
-        "price": 171.95
+        "price": 173.1
       },
       "priceFx": {
         "from": "USD",
@@ -650,9 +650,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 170.46,
+        "price": 172.29,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:03.000Z"
+        "asOf": "2026-12-11T21:00:03.000Z"
       }
     },
     {
@@ -759,7 +759,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh600900",
       "priceAsOf": "2026-12-11T08:15:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -990,7 +990,7 @@
       "high1": 290,
       "low2": 151.67,
       "high2": 403.81,
-      "price": 201.79,
+      "price": 208,
       "currency": "$",
       "note": "2026-10-20｜2026财年三季报后重估",
       "memo": "基于26中报更新估值",
@@ -998,15 +998,15 @@
       "valuationDate": "2026-10-20",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/ADBE/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:33:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "ADBE",
         "currency": "USD",
-        "price": 201.789
+        "price": 208
       },
       "priceFx": {
         "from": "USD",
@@ -1016,9 +1016,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 204.015,
+        "price": 207.89,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:01.000Z"
+        "asOf": "2026-12-11T21:00:01.000Z"
       }
     },
     {
@@ -1055,7 +1055,7 @@
       "high1": 501.25,
       "low2": 393.84,
       "high2": 626.57,
-      "price": 405.36,
+      "price": 407.08,
       "currency": "€",
       "note": "2026-10-29｜2027财年一季报后重估",
       "memo": "基于26年中报更新估值",
@@ -1063,27 +1063,27 @@
       "valuationDate": "2026-10-29",
       "priceSource": "Nasdaq last sale; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/MSFT/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "MSFT",
         "currency": "USD",
-        "price": 440.015
+        "price": 440.4625
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.92123,
-        "date": "2026-12-10",
+        "rate": 0.92421,
+        "date": "2026-12-11",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 441.6,
+        "price": 439.91,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:01.000Z"
+        "asOf": "2026-12-11T21:00:01.000Z"
       }
     },
     {
@@ -1093,22 +1093,22 @@
       "high1": 175,
       "low2": 97,
       "high2": 224,
-      "price": 79.74,
+      "price": 75.83,
       "currency": "$",
       "note": "2026年二季报后估值",
       "memo": "已经更新呢26年半年报",
       "group": "watch_T212",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/NOW/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "NOW",
         "currency": "USD",
-        "price": 79.74
+        "price": 75.83
       },
       "priceFx": {
         "from": "USD",
@@ -1118,9 +1118,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 79.95,
+        "price": 75.55,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:03.000Z"
+        "asOf": "2026-12-11T21:00:03.000Z"
       }
     },
     {
@@ -1130,7 +1130,7 @@
       "high1": 340,
       "low2": 257,
       "high2": 435,
-      "price": 270.2,
+      "price": 270.13,
       "currency": "$",
       "note": "2026-10-29｜2026年三季报后重估",
       "memo": "26年中报之后修正",
@@ -1138,15 +1138,15 @@
       "valuationDate": "2026-10-29",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/GOOGL/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "GOOGL",
         "currency": "USD",
-        "price": 270.2
+        "price": 270.13
       },
       "priceFx": {
         "from": "USD",
@@ -1156,9 +1156,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 271.98,
+        "price": 268.85,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:01.000Z"
+        "asOf": "2026-12-11T21:00:00.000Z"
       }
     },
     {
@@ -1196,7 +1196,7 @@
       "high1": 580,
       "low2": 444,
       "high2": 640,
-      "price": 580,
+      "price": 578,
       "currency": "€",
       "note": "2026-10-31｜2026年中报＋三季度初步业绩后重估",
       "memo": "",
@@ -1206,7 +1206,7 @@
     {
       "name": "Siltronic",
       "code": "WAF.DE",
-      "price": 47.62,
+      "price": 48.82,
       "currency": "€",
       "note": "2026-11-04｜2026年三季报后估值复核",
       "group": "Trade Republic",
@@ -1247,14 +1247,14 @@
       "valuationModel": "reports/WAF-20261104-model.json",
       "priceSource": "Yahoo WAF.DE Xetra ordinary share quote (EUR)",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/WAF.DE?interval=1d&range=5d",
-      "priceAsOf": "2026-12-11T10:17:59.000Z",
+      "priceAsOf": "2026-12-11T16:38:45.000Z",
       "priceTimestampType": "Exchange regular-market quote time",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
       "priceNative": {
         "symbol": "WAF.DE",
         "isin": "DE000WAF3001",
         "currency": "EUR",
-        "price": 47.62
+        "price": 48.82
       },
       "priceFx": {
         "from": "EUR",
@@ -1267,7 +1267,7 @@
     {
       "name": "携程",
       "code": "TCOM.US",
-      "price": 43.27,
+      "price": 44.35,
       "currency": "$",
       "note": "2026-10-14｜2026年二季报后重估",
       "group": "watch_T212",
@@ -1279,15 +1279,15 @@
       "valuationDate": "2026-10-14",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/TCOM/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:16:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "TCOM",
         "currency": "USD",
-        "price": 43.2711
+        "price": 44.35
       },
       "priceFx": {
         "from": "USD",
@@ -1297,15 +1297,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 42.61,
+        "price": 44.26,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:00.000Z"
+        "asOf": "2026-12-11T21:00:01.000Z"
       }
     },
     {
       "name": "Cloudflare",
       "code": "NET.US",
-      "price": 343,
+      "price": 311.99,
       "currency": "$",
       "note": "2026-10-16｜2026年二季报后估值复核",
       "group": "watch_T212",
@@ -1317,15 +1317,15 @@
       "valuationDate": "2026-10-16",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/NET/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "NET",
         "currency": "USD",
-        "price": 343
+        "price": 311.99
       },
       "priceFx": {
         "from": "USD",
@@ -1335,15 +1335,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 330.87,
+        "price": 309.43,
         "currency": "USD",
-        "asOf": "2026-12-10T21:02:55.000Z"
+        "asOf": "2026-12-11T21:02:11.000Z"
       }
     },
     {
       "name": "英伟达",
       "code": "NVDA.US",
-      "price": 116.6,
+      "price": 118.21,
       "currency": "€",
       "note": "2026-10-15｜2027财年二季报后重估",
       "group": "watch_TR",
@@ -1355,27 +1355,27 @@
       "valuationDate": "2026-10-15",
       "priceSource": "Nasdaq last sale; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/NVDA/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "NVDA",
         "currency": "USD",
-        "price": 126.57
+        "price": 127.9
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.92123,
-        "date": "2026-12-10",
+        "rate": 0.92421,
+        "date": "2026-12-11",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 125.57,
+        "price": 127.53,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:00.000Z"
+        "asOf": "2026-12-11T21:00:00.000Z"
       }
     },
     {
@@ -1395,7 +1395,7 @@
     {
       "name": "甲骨文",
       "code": "ORCL.US",
-      "price": 96.64,
+      "price": 98.14,
       "currency": "$",
       "note": "2026-11-02｜2027财年一季报及新指引后重估",
       "group": "Trading 212",
@@ -1440,15 +1440,15 @@
       "valuationCaveat": "H为FY2028共识兑现后的盈利估值；Z为同一盈利的17.3–34.7倍情景外沿。DCF基准133.49美元/股另列。11月2日拟股债融资尚未定价；供应商融资设备投入仍有未验证项，压力档不是股价底线。",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/ORCL/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "ORCL",
         "currency": "USD",
-        "price": 96.64
+        "price": 98.14
       },
       "priceFx": {
         "from": "USD",
@@ -1458,15 +1458,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 96.76,
+        "price": 97.18,
         "currency": "USD",
-        "asOf": "2026-12-10T21:03:56.000Z"
+        "asOf": "2026-12-11T21:03:34.000Z"
       }
     },
     {
       "name": "Bloom Energy",
       "code": "BE.US",
-      "price": 182.44,
+      "price": 176.56,
       "currency": "$",
       "note": "2026-12-05｜2026年三季报后订单情景复核",
       "group": "watch_T212",
@@ -1478,15 +1478,15 @@
       "valuationDate": "2026-12-05",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/BE/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "BE",
         "currency": "USD",
-        "price": 182.44
+        "price": 176.56
       },
       "priceFx": {
         "from": "USD",
@@ -1496,9 +1496,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 180.31,
+        "price": 175.94,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:02.000Z"
+        "asOf": "2026-12-11T21:00:03.000Z"
       },
       "valuationReviewDate": "2026-12-05",
       "valuationRangesAsOf": "2026-10-24",
@@ -1627,7 +1627,7 @@
     {
       "name": "SK海力士",
       "code": "SKHY.US",
-      "price": 124.9,
+      "price": 129.07,
       "currency": "$",
       "note": "2026-11-02｜2026年三季度初步业绩后情景复核",
       "group": "Trading 212",
@@ -1638,7 +1638,7 @@
       "memo": "",
       "valuationDate": "2026-11-02",
       "priceUnit": "USD/ADS",
-      "priceAsOf": "2026-12-11T10:34:00.000Z",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
       "priceSource": "Nasdaq last sale",
       "valuationHorizon": 6,
       "valuationScenarios": {
@@ -1665,14 +1665,14 @@
       "valuationCaveat": "H为六年路径、12.5%折现率下的10—12倍核心带；Z为四年10倍至八年12倍的情景外沿。四年路径仍假设前三年高利润兑现，区间不构成价格保证。",
       "valuationHorizonLabel": "H：6年10—12倍；Z：4年10倍—8年12倍",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/SKHY/info?assetclass=stocks",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "SKHY",
         "currency": "USD",
-        "price": 124.9
+        "price": 129.07
       },
       "priceFx": {
         "from": "USD",
@@ -1682,15 +1682,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 124.62,
+        "price": 128.85,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:00.000Z"
+        "asOf": "2026-12-11T21:00:00.000Z"
       }
     },
     {
       "name": "英特尔",
       "code": "INTC.US",
-      "price": 49.64,
+      "price": 50.54,
       "currency": "€",
       "note": "2026-10-30｜2026年三季报后转型重估",
       "group": "watch_TR",
@@ -1702,33 +1702,33 @@
       "valuationDate": "2026-10-30",
       "priceSource": "Nasdaq last sale; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/INTC/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:35:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.569Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "INTC",
         "currency": "USD",
-        "price": 53.88
+        "price": 54.685
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.92123,
-        "date": "2026-12-10",
+        "rate": 0.92421,
+        "date": "2026-12-11",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 53.28,
+        "price": 54.65,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:01.000Z"
+        "asOf": "2026-12-11T21:00:02.000Z"
       }
     },
     {
       "name": "Nebius",
       "code": "NBIS.US",
-      "price": 91.18,
+      "price": 85,
       "currency": "$",
       "note": "2026-10-30｜2026年二季报后估值",
       "group": "Trading 212",
@@ -1740,15 +1740,15 @@
       "valuationDate": "2026-10-30",
       "priceSource": "Nasdaq last sale",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/NBIS/info?assetclass=stocks",
-      "priceAsOf": "2026-12-11T10:35:00.000Z",
-      "priceObservedAt": "2026-12-11T10:35:12.570Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "NBIS",
         "currency": "USD",
-        "price": 91.18
+        "price": 85
       },
       "priceFx": {
         "from": "USD",
@@ -1758,15 +1758,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 90.23,
+        "price": 84.29,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:00.000Z"
+        "asOf": "2026-12-11T21:00:00.000Z"
       }
     },
     {
       "name": "Lumentum",
       "code": "LITE.US",
-      "price": 512.94,
+      "price": 531.49,
       "currency": "€",
       "note": "2026-11-03｜2027财年一季报后独立经营复核",
       "group": "Trade Republic",
@@ -1856,29 +1856,29 @@
       "holdingPlatform": "Trade Republic",
       "holdingStatus": "held",
       "holdingConfirmedDate": "2026-11-04",
-      "priceAsOf": "2026-12-11T10:35:00.000Z",
+      "priceAsOf": "2026-12-12T00:46:00.000Z",
       "priceSource": "Nasdaq last sale; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://api.nasdaq.com/api/quote/LITE/info?assetclass=stocks",
       "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
       "priceNative": {
         "symbol": "LITE",
         "currency": "USD",
-        "price": 556.8
+        "price": 575.07
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.92123,
-        "date": "2026-12-10",
+        "rate": 0.92421,
+        "date": "2026-12-11",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
-      "priceObservedAt": "2026-12-11T10:35:12.570Z",
-      "priceSession": "pre",
+      "priceObservedAt": "2026-12-12T00:47:00.127Z",
+      "priceSession": "post",
       "priceTimestampPrecision": "minute",
       "priceRegularQuote": {
-        "price": 552.6,
+        "price": 574.78,
         "currency": "USD",
-        "asOf": "2026-12-10T21:00:01.000Z"
+        "asOf": "2026-12-11T21:00:01.000Z"
       }
     }
   ],
