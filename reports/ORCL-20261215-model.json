@@ -1,0 +1,955 @@
+{
+  "date": "2026-12-15",
+  "balance_date": "2026-11-30",
+  "units": "USD bn; shares bn; USD/share",
+  "price": 101.5934,
+  "quote_time": "Dec 15, 2026 1:34 AM ET",
+  "quote_session": "Global Trading Session",
+  "regular_close_yahoo": 98.6,
+  "rf": 0.05,
+  "live_rf": 0.04859,
+  "erp": 0.0492,
+  "betas": {
+    "SPY": {
+      "beta": 1.8414913662622785,
+      "r2": 0.29630745867171404,
+      "n": 156,
+      "first": "2023-12-18",
+      "last": "2026-12-07"
+    },
+    "IGV": {
+      "beta": 1.1943318520110708,
+      "r2": 0.4569222624912556,
+      "n": 156,
+      "first": "2023-12-18",
+      "last": "2026-12-07"
+    }
+  },
+  "ke": 0.1406013752201041,
+  "kd": 0.07767500000000001,
+  "kp": 0.065,
+  "tax": 0.2,
+  "wacc": 0.11548888743015871,
+  "capital_weights": {
+    "equity": 0.6795498238923912,
+    "debt": 0.30979503030965533,
+    "preferred": 0.010655145797953515
+  },
+  "shares": 3.109942897,
+  "shares_guide": 3.15,
+  "shares_note": "proforma cover plus actual Nov4 issue; no new ending count in 8-K tables",
+  "debt": 134.851,
+  "cash": 34.738,
+  "finance_lease": 9.185,
+  "preferred": 4.954,
+  "nci": 0.424,
+  "nonop": 2.4,
+  "bridge": 112.276,
+  "stale_bridge_items": [
+    "finance lease balance",
+    "preferred book value",
+    "NCI",
+    "non-operating investment book proxy"
+  ],
+  "q1": {
+    "revenue": 19.345,
+    "ocf": 23.103,
+    "capex": 28.499,
+    "sbc": 1.127,
+    "interest": 1.428,
+    "lease": 1.539
+  },
+  "q2": {
+    "revenue": 22.089,
+    "cloud": 14.328,
+    "oci": 10.037,
+    "apps": 4.291,
+    "software": 5.637,
+    "hardware": 0.723,
+    "services": 1.401,
+    "ebit": 7.43,
+    "interest": 1.531,
+    "nonop": 0.338,
+    "tax": 1.279,
+    "net": 4.958,
+    "common": 4.877,
+    "pref_div": 0.081,
+    "sbc": 1.14,
+    "ocf": 6.407,
+    "capex": 30.825,
+    "prepayments": 0.504,
+    "fcf": -24.418
+  },
+  "h1": {
+    "revenue": 41.434,
+    "ocf": 29.51,
+    "capex": 59.324,
+    "sbc": 2.267,
+    "interest": 2.959,
+    "net": 9.718,
+    "common": 9.555,
+    "prepayments": 11.867,
+    "fcf": -29.813999999999997
+  },
+  "h1_lease_proxy": 2.86434,
+  "q2_lease_proxy": 1.32534,
+  "h1_economic_fcff": -32.57814,
+  "fy27_revenue_consensus": 90.61,
+  "fy28_revenue_consensus": 131.75,
+  "fy28_eps_consensus": 11.0,
+  "fy27_consensus_fcf": -34.49,
+  "fy27_guide_implied_fcf": -34.81399999999999,
+  "h2_guide": -5.0,
+  "interest_path": [
+    7.0,
+    8.02675,
+    8.226750000000001,
+    8.226750000000001,
+    8.226750000000001,
+    8.226750000000001,
+    8.226750000000001,
+    8.226750000000001,
+    8.226750000000001,
+    8.226750000000001
+  ],
+  "relative": {
+    "adjusted_profit": 33.261096,
+    "sbc_after_tax": 5.2700000000000005,
+    "owner_profit": 27.991096000000002,
+    "owner_eps": 9.000517670919796,
+    "h": 1.45927446954141,
+    "values": {
+      "bear": {
+        "eps": 9.000517670919796,
+        "multiple": 17.3,
+        "future": 155.7089557069125,
+        "present": 128.51078123336387,
+        "upside": 0.2649520661122067
+      },
+      "base": {
+        "eps": 9.000517670919796,
+        "multiple": 24,
+        "future": 216.0124241020751,
+        "present": 178.28085257807703,
+        "upside": 0.7548467969186683
+      },
+      "bull": {
+        "eps": 9.000517670919796,
+        "multiple": 34.7,
+        "future": 312.317963180917,
+        "present": 257.76439935246975,
+        "upside": 1.5372159938782417
+      }
+    },
+    "band": [
+      170.85248372065718,
+      185.70922143549691
+    ]
+  },
+  "relative_published_eps": {
+    "adjusted_profit": 34.65,
+    "sbc_after_tax": 5.2700000000000005,
+    "owner_profit": 29.38,
+    "owner_eps": 9.326984126984128,
+    "h": 1.45927446954141,
+    "values": {
+      "bear": {
+        "eps": 9.326984126984128,
+        "multiple": 17.3,
+        "future": 161.35682539682543,
+        "present": 133.17211970846822,
+        "upside": 0.3108343623549188
+      },
+      "base": {
+        "eps": 9.326984126984128,
+        "multiple": 24,
+        "future": 223.84761904761905,
+        "present": 184.74744930654546,
+        "upside": 0.8184985373709852
+      },
+      "bull": {
+        "eps": 9.326984126984128,
+        "multiple": 34.7,
+        "future": 323.64634920634927,
+        "present": 267.11402045571367,
+        "upside": 1.6292458019488834
+      }
+    },
+    "band": [
+      177.04963891877273,
+      192.4452596943182
+    ]
+  },
+  "dcf": {
+    "price": 113.8387617117062,
+    "rows": [
+      {
+        "fy": 2027,
+        "revenue": 90.61,
+        "reported_fcf": -34.81399999999999,
+        "sbc": 4.5305,
+        "interest_aftertax": 5.6000000000000005,
+        "lease_investment": 5.436599999999999,
+        "extra_vendor": 0.0,
+        "full_fcff": -39.181099999999994,
+        "incurred_fcff": -32.57814,
+        "remaining_fcff": -6.602959999999996,
+        "t": 0.49828884325804246,
+        "pv": -6.252983213110721
+      },
+      {
+        "fy": 2028,
+        "revenue": 131.75,
+        "reported_fcf": -5.1814,
+        "sbc": 6.5875,
+        "interest_aftertax": 6.4214,
+        "lease_investment": 6.5875,
+        "extra_vendor": 0.0,
+        "full_fcff": -11.935,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": -11.935,
+        "t": 1.5003422313483916,
+        "pv": -10.129973447284678
+      },
+      {
+        "fy": 2029,
+        "revenue": 185.0,
+        "reported_fcf": 30.0,
+        "sbc": 9.25,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 7.4,
+        "extra_vendor": 0.0,
+        "full_fcff": 19.931400000000004,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 19.931400000000004,
+        "t": 2.4996577686516086,
+        "pv": 15.166694141836377
+      },
+      {
+        "fy": 2030,
+        "revenue": 225.0,
+        "reported_fcf": 44.818599999999996,
+        "sbc": 11.25,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 6.75,
+        "extra_vendor": 0.0,
+        "full_fcff": 33.4,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 33.4,
+        "t": 3.4989733059548254,
+        "pv": 22.78593375831828
+      },
+      {
+        "fy": 2031,
+        "revenue": 247.5,
+        "reported_fcf": 54.818599999999996,
+        "sbc": 12.375,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 4.95,
+        "extra_vendor": 0.0,
+        "full_fcff": 44.074999999999996,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 44.074999999999996,
+        "t": 4.498288843258043,
+        "pv": 26.95751929147406
+      },
+      {
+        "fy": 2032,
+        "revenue": 264.825,
+        "reported_fcf": 61.818599999999996,
+        "sbc": 13.24125,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 3.9723749999999995,
+        "extra_vendor": 0.0,
+        "full_fcff": 51.186375,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 51.186375,
+        "t": 5.500342231348392,
+        "pv": 28.059457168695328
+      },
+      {
+        "fy": 2033,
+        "revenue": 280.7145,
+        "reported_fcf": 66.8186,
+        "sbc": 14.035725,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 2.807145,
+        "extra_vendor": 0.0,
+        "full_fcff": 56.55713000000001,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 56.55713000000001,
+        "t": 6.499657768651608,
+        "pv": 27.795820215562543
+      },
+      {
+        "fy": 2034,
+        "revenue": 294.750225,
+        "reported_fcf": 71.8186,
+        "sbc": 14.73751125,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 2.94750225,
+        "extra_vendor": 0.0,
+        "full_fcff": 60.71498650000001,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 60.71498650000001,
+        "t": 7.498973305954825,
+        "pv": 26.751939511369606
+      },
+      {
+        "fy": 2035,
+        "revenue": 306.540234,
+        "reported_fcf": 75.8186,
+        "sbc": 15.3270117,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 3.06540234,
+        "extra_vendor": 0.0,
+        "full_fcff": 64.00758596,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 64.00758596,
+        "t": 8.498288843258042,
+        "pv": 25.284714787643182
+      },
+      {
+        "fy": 2036,
+        "revenue": 315.73644102,
+        "reported_fcf": 78.8186,
+        "sbc": 15.786822051,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 3.1573644101999996,
+        "extra_vendor": 0.0,
+        "full_fcff": 66.4558135388,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 66.4558135388,
+        "t": 9.500342231348391,
+        "pv": 23.52864283480808
+      }
+    ],
+    "ev": 464.40047853826064,
+    "pv_explicit": 179.94776504931207,
+    "pv_terminal": 284.4527134889486,
+    "tv_share": 0.6125159784164893,
+    "terminal_nopat": 85.85505304215842,
+    "terminal_reinvestment": 17.171010608431683,
+    "terminal_fcff": 68.68404243372673,
+    "terminal_value": 803.4265563444029,
+    "r": 0.11548888743015871,
+    "g": 0.03,
+    "roic": 0.15,
+    "margin": 0.33,
+    "bridge": 112.276,
+    "shares": 3.109942897,
+    "bs": "2026-11-30",
+    "date": "2026-12-15",
+    "roll": 1.005417316791648,
+    "roll_t": 0.04106776180698152,
+    "equity_pre": 354.03204838859625,
+    "equity": 354.03204838859625,
+    "overlay": 0.0,
+    "fin_t": 0.0
+  },
+  "dcf_bear": {
+    "price": 45.687130355409366,
+    "rows": [
+      {
+        "fy": 2027,
+        "revenue": 90.61,
+        "reported_fcf": -40,
+        "sbc": 4.5305,
+        "interest_aftertax": 5.6000000000000005,
+        "lease_investment": 5.436599999999999,
+        "extra_vendor": 0.0,
+        "full_fcff": -44.3671,
+        "incurred_fcff": -32.57814,
+        "remaining_fcff": -11.788960000000003,
+        "t": 0.49828884325804246,
+        "pv": -11.16410957813372
+      },
+      {
+        "fy": 2028,
+        "revenue": 131.75,
+        "reported_fcf": -20,
+        "sbc": 6.5875,
+        "interest_aftertax": 6.4214,
+        "lease_investment": 6.5875,
+        "extra_vendor": 0.0,
+        "full_fcff": -26.7536,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": -26.7536,
+        "t": 1.5003422313483916,
+        "pv": -22.70743675067242
+      },
+      {
+        "fy": 2029,
+        "revenue": 148.0,
+        "reported_fcf": 10,
+        "sbc": 7.4,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 5.92,
+        "extra_vendor": 0.0,
+        "full_fcff": 3.2614,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 3.2614,
+        "t": 2.4996577686516086,
+        "pv": 2.4817451997443807
+      },
+      {
+        "fy": 2030,
+        "revenue": 180.0,
+        "reported_fcf": 20,
+        "sbc": 9.0,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 5.3999999999999995,
+        "extra_vendor": 0.0,
+        "full_fcff": 12.181400000000004,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 12.181400000000004,
+        "t": 3.4989733059548254,
+        "pv": 8.310316571364623
+      },
+      {
+        "fy": 2031,
+        "revenue": 198.0,
+        "reported_fcf": 30,
+        "sbc": 9.9,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 3.96,
+        "extra_vendor": 0.0,
+        "full_fcff": 22.721400000000003,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 22.721400000000003,
+        "t": 4.498288843258043,
+        "pv": 13.897052270659078
+      },
+      {
+        "fy": 2032,
+        "revenue": 211.86,
+        "reported_fcf": 35,
+        "sbc": 10.593000000000002,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 3.1779,
+        "extra_vendor": 0.0,
+        "full_fcff": 27.810499999999998,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 27.810499999999998,
+        "t": 5.500342231348392,
+        "pv": 15.245219720873013
+      },
+      {
+        "fy": 2033,
+        "revenue": 224.5716,
+        "reported_fcf": 40,
+        "sbc": 11.228580000000001,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 2.245716,
+        "extra_vendor": 0.0,
+        "full_fcff": 33.107104,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 33.107104,
+        "t": 6.499657768651608,
+        "pv": 16.270965493509507
+      },
+      {
+        "fy": 2034,
+        "revenue": 235.80018,
+        "reported_fcf": 43,
+        "sbc": 11.790009000000001,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 2.3580018000000003,
+        "extra_vendor": 0.0,
+        "full_fcff": 35.43338919999999,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 35.43338919999999,
+        "t": 7.498973305954825,
+        "pv": 15.612486129124262
+      },
+      {
+        "fy": 2035,
+        "revenue": 245.2321872,
+        "reported_fcf": 45,
+        "sbc": 12.261609360000001,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 2.452321872,
+        "extra_vendor": 0.0,
+        "full_fcff": 36.867468768,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 36.867468768,
+        "t": 8.498288843258042,
+        "pv": 14.563639899242075
+      },
+      {
+        "fy": 2036,
+        "revenue": 252.589152816,
+        "reported_fcf": 47,
+        "sbc": 12.6294576408,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 2.52589152816,
+        "extra_vendor": 0.0,
+        "full_fcff": 38.42605083104,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 38.42605083104,
+        "t": 9.500342231348391,
+        "pv": 13.604721354104816
+      }
+    ],
+    "ev": 253.59479783662258,
+    "pv_explicit": 66.11460030981561,
+    "pv_terminal": 187.48019752680696,
+    "tv_share": 0.7392903920986199,
+    "terminal_nopat": 60.35870395691135,
+    "terminal_reinvestment": 15.089675989227837,
+    "terminal_fcff": 45.26902796768351,
+    "terminal_value": 529.5311394088109,
+    "r": 0.11548888743015871,
+    "g": 0.03,
+    "roic": 0.12,
+    "margin": 0.29,
+    "bridge": 112.276,
+    "shares": 3.109942897,
+    "bs": "2026-11-30",
+    "date": "2026-12-15",
+    "roll": 1.005417316791648,
+    "roll_t": 0.04106776180698152,
+    "equity_pre": 142.08436653311844,
+    "equity": 142.08436653311844,
+    "overlay": 0.0,
+    "fin_t": 0.0
+  },
+  "dcf_bull": {
+    "price": 140.42850974702006,
+    "rows": [
+      {
+        "fy": 2027,
+        "revenue": 90.61,
+        "reported_fcf": -30,
+        "sbc": 4.5305,
+        "interest_aftertax": 5.6000000000000005,
+        "lease_investment": 5.436599999999999,
+        "extra_vendor": 0.0,
+        "full_fcff": -34.3671,
+        "incurred_fcff": -32.57814,
+        "remaining_fcff": -1.788960000000003,
+        "t": 0.49828884325804246,
+        "pv": -1.6941397265660523
+      },
+      {
+        "fy": 2028,
+        "revenue": 131.75,
+        "reported_fcf": 0,
+        "sbc": 6.5875,
+        "interest_aftertax": 6.4214,
+        "lease_investment": 6.5875,
+        "extra_vendor": 0.0,
+        "full_fcff": -6.7536000000000005,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": -6.7536000000000005,
+        "t": 1.5003422313483916,
+        "pv": -5.7321984644810895
+      },
+      {
+        "fy": 2029,
+        "revenue": 185.0,
+        "reported_fcf": 40,
+        "sbc": 9.25,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 7.4,
+        "extra_vendor": 0.0,
+        "full_fcff": 29.931400000000004,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 29.931400000000004,
+        "t": 2.4996577686516086,
+        "pv": 22.77614161759642
+      },
+      {
+        "fy": 2030,
+        "revenue": 225.0,
+        "reported_fcf": 55,
+        "sbc": 11.25,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 6.75,
+        "extra_vendor": 0.0,
+        "full_fcff": 43.5814,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 43.5814,
+        "t": 3.4989733059548254,
+        "pv": 29.73182315852612
+      },
+      {
+        "fy": 2031,
+        "revenue": 247.5,
+        "reported_fcf": 65,
+        "sbc": 12.375,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 4.95,
+        "extra_vendor": 0.0,
+        "full_fcff": 54.2564,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 54.2564,
+        "t": 4.498288843258043,
+        "pv": 33.18475211993042
+      },
+      {
+        "fy": 2032,
+        "revenue": 264.825,
+        "reported_fcf": 72,
+        "sbc": 13.24125,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 3.9723749999999995,
+        "extra_vendor": 0.0,
+        "full_fcff": 61.367774999999995,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 61.367774999999995,
+        "t": 5.500342231348392,
+        "pv": 33.6407189247262
+      },
+      {
+        "fy": 2033,
+        "revenue": 280.7145,
+        "reported_fcf": 77,
+        "sbc": 14.035725,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 2.807145,
+        "extra_vendor": 0.0,
+        "full_fcff": 66.73853,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 66.73853,
+        "t": 6.499657768651608,
+        "pv": 32.799616623596826
+      },
+      {
+        "fy": 2034,
+        "revenue": 294.750225,
+        "reported_fcf": 82,
+        "sbc": 14.73751125,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 2.94750225,
+        "extra_vendor": 0.0,
+        "full_fcff": 70.8963865,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 70.8963865,
+        "t": 7.498973305954825,
+        "pv": 31.238018034026585
+      },
+      {
+        "fy": 2035,
+        "revenue": 306.540234,
+        "reported_fcf": 86,
+        "sbc": 15.3270117,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 3.06540234,
+        "extra_vendor": 0.0,
+        "full_fcff": 74.18898596,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 74.18898596,
+        "t": 8.498288843258042,
+        "pv": 29.30664111524734
+      },
+      {
+        "fy": 2036,
+        "revenue": 315.73644102,
+        "reported_fcf": 89,
+        "sbc": 15.786822051,
+        "interest_aftertax": 6.581400000000001,
+        "lease_investment": 3.1573644101999996,
+        "extra_vendor": 0.0,
+        "full_fcff": 76.6372135388,
+        "incurred_fcff": 0.0,
+        "remaining_fcff": 76.6372135388,
+        "t": 9.500342231348391,
+        "pv": 27.133361690871013
+      }
+    ],
+    "ev": 546.6475183041177,
+    "pv_explicit": 232.3847350934738,
+    "pv_terminal": 314.2627832106439,
+    "tv_share": 0.5748910818905598,
+    "terminal_nopat": 91.058389590168,
+    "terminal_reinvestment": 15.176398265028,
+    "terminal_fcff": 75.88199132514,
+    "terminal_value": 887.6240363653441,
+    "r": 0.11548888743015871,
+    "g": 0.03,
+    "roic": 0.18,
+    "margin": 0.35,
+    "bridge": 112.276,
+    "shares": 3.109942897,
+    "bs": "2026-11-30",
+    "date": "2026-12-15",
+    "roll": 1.005417316791648,
+    "roll_t": 0.04106776180698152,
+    "equity_pre": 436.72464642404026,
+    "equity": 436.72464642404026,
+    "overlay": 0.0,
+    "fin_t": 0.0
+  },
+  "r_grid": [
+    0.09548888743015871,
+    0.10548888743015872,
+    0.11548888743015871,
+    0.1254888874301587,
+    0.13548888743015872
+  ],
+  "g_grid": [
+    0.02,
+    0.025,
+    0.03,
+    0.035,
+    0.04
+  ],
+  "sensitivity": [
+    [
+      162.007813291967,
+      166.62387698031716,
+      171.88713354101995,
+      177.9580734955201,
+      185.05503336970705
+    ],
+    [
+      132.93688548644778,
+      135.7607240986714,
+      138.9127441508563,
+      142.46278248933226,
+      146.50200380674636
+    ],
+    [
+      110.20315020041122,
+      111.93808512545027,
+      113.8387617117062,
+      115.93606776242271,
+      118.26907448486381
+    ],
+    [
+      91.98924849683146,
+      93.04178728682336,
+      94.173954644167,
+      95.39895029475345,
+      96.73306202101276
+    ],
+    [
+      77.10842656175895,
+      77.72392312786063,
+      78.37230206252741,
+      79.05847172469412,
+      79.7883685214942
+    ]
+  ],
+  "implied_wacc": 0.12144270989765843,
+  "implied_g": -0.012646159138096405,
+  "waterfall": [
+    {
+      "step": "12月4日旧模型精确重放",
+      "price": 113.59027927235792
+    },
+    {
+      "step": "只推进日期，保持旧财务输入",
+      "price": 114.0409195540518
+    },
+    {
+      "step": "更新周Beta和最新报价资本权重；rf、ERP、Kd方法不变",
+      "price": 112.24947151466246
+    },
+    {
+      "step": "更新全年FCF、营收共识及FY27官方利息指引",
+      "price": 112.370301878545
+    },
+    {
+      "step": "以11月底现金/借款及已发生H1现金流重置；融资不再叠加",
+      "price": 113.96168663398537
+    },
+    {
+      "step": "用最新披露借款更新资本权重",
+      "price": 113.8387617117062
+    }
+  ],
+  "relative_waterfall": [
+    {
+      "step": "12月4日旧盈利参照",
+      "price": 178.88083546644046
+    },
+    {
+      "step": "只推进日期",
+      "price": 179.5874750201414
+    },
+    {
+      "step": "更新Ke",
+      "price": 179.41854534780077
+    },
+    {
+      "step": "更新财务一致预期；同一保守股数口径",
+      "price": 178.28085257807703
+    }
+  ],
+  "history": [
+    {
+      "fy": 2022,
+      "date": "2022-05-31",
+      "price": 71.91999816894531,
+      "adjusted_eps": 4.9,
+      "sbc_after_tax": 2.02,
+      "shares": 2.786,
+      "owner_eps": 4.17494615936827,
+      "pe_owner": 17.226569019953025,
+      "pe_adjusted": 14.677550646723532
+    },
+    {
+      "fy": 2023,
+      "date": "2023-05-31",
+      "price": 105.94000244140625,
+      "adjusted_eps": 5.12,
+      "sbc_after_tax": 2.745,
+      "shares": 2.766,
+      "owner_eps": 4.127592190889371,
+      "pe_owner": 25.66629587953053,
+      "pe_adjusted": 20.691406726837158
+    },
+    {
+      "fy": 2024,
+      "date": "2024-05-31",
+      "price": 117.19000244140625,
+      "adjusted_eps": 5.56,
+      "sbc_after_tax": 3.061,
+      "shares": 2.823,
+      "owner_eps": 4.4756925256818985,
+      "pe_owner": 26.18365800799769,
+      "pe_adjusted": 21.077338568598247
+    },
+    {
+      "fy": 2025,
+      "date": "2025-05-30",
+      "price": 165.52999877929688,
+      "adjusted_eps": 6.03,
+      "sbc_after_tax": 3.624,
+      "shares": 2.866,
+      "owner_eps": 4.765519888346127,
+      "pe_owner": 34.734929799389434,
+      "pe_adjusted": 27.451077741176928
+    },
+    {
+      "fy": 2026,
+      "date": "2026-05-29",
+      "price": 225.77999877929688,
+      "adjusted_eps": 6.83,
+      "sbc_after_tax": 3.711,
+      "shares": 2.914,
+      "owner_eps": 5.556492793411119,
+      "pe_owner": 40.633544786925036,
+      "pe_adjusted": 33.05710084616352
+    }
+  ],
+  "validation": {
+    "q2_revenue_sum": 22.089,
+    "q2_net": 4.958,
+    "q2_common": 4.877,
+    "q2_eps": 1.5772962483829236,
+    "h1_revenue_sum": 41.434,
+    "h1_ocf_sum": 29.51,
+    "h1_capex_sum": 59.324,
+    "h1_sbc_sum": 2.267,
+    "h1_interest_sum": 2.9589999999999996,
+    "balance_assets": 339.58599999999996,
+    "balance_liab_equity": 339.586,
+    "h1_financing_sum": 35.669000000000004,
+    "cash_total_change": 5.167000000000001,
+    "h1_revenue_component_rounding": 0.0,
+    "h1_common_rounding": 0.0010000000000012221,
+    "q2_net_cash_outlay": 25.492999999999995,
+    "h1_net_cash_outlay": 43.458999999999996,
+    "old_replay_error": 0.0
+  },
+  "sbc_sensitivity": {
+    "0.04": {
+      "dcf": 118.00652092630929,
+      "relative": 184.9939880200509
+    },
+    "0.05": {
+      "dcf": 113.8387617117062,
+      "relative": 178.28085257807703
+    },
+    "0.06": {
+      "dcf": 109.6710024971031,
+      "relative": 171.56771713610317
+    },
+    "0.07": {
+      "dcf": 105.50324328250002,
+      "relative": 164.85458169412925
+    }
+  },
+  "vendor_sensitivity": {
+    "0": 113.8387617117062,
+    "5": 108.60319375887802,
+    "10": 103.36762580604986,
+    "15": 98.13205785322168
+  },
+  "extra_claim_sensitivity": {
+    "0": 113.8387617117062,
+    "5": 112.22230547747515,
+    "10": 110.6058492432441
+  },
+  "ending_shares_sensitivity": {
+    "3.109942897": 113.8387617117062,
+    "3.15": 112.39112647257024,
+    "3.2": 110.63501512143633
+  },
+  "h2_fcf_sensitivity": {
+    "-15": 110.77720335079687,
+    "-10": 112.30798253125154,
+    "-5": 113.8387617117062,
+    "0": 115.36954089216087
+  },
+  "lease_proxy_sensitivity": {
+    "0.5": 113.63588142380382,
+    "1": 113.8387617117062,
+    "1.5": 114.04164199960859
+  },
+  "roic_sensitivity": {
+    "0.1": 102.34362766012742,
+    "0.12": 108.0911946859168,
+    "0.15": 113.8387617117062,
+    "0.2": 119.5863287374956
+  },
+  "relative_profit_sensitivity": {
+    "0": 178.28085257807703,
+    "0.1": 160.45276732026934,
+    "0.2": 142.62468206246163
+  },
+  "changes": {
+    "relative": -0.0033540926103063917,
+    "dcf": 0.0021875326034941356,
+    "bear": 0.024463903336879866
+  },
+  "dcf_vs_relative_gap": 0.3614638921369798,
+  "upside_dcf": 0.12053304360033423,
+  "upside_relative": 0.7548467969186683,
+  "rpo": {
+    "total": 638,
+    "old_total": 664,
+    "qoq": -0.03915662650602414,
+    "new_oci_contracts": 42,
+    "next12_bucket_not_disclosed_in_new_release": true,
+    "do_not_reuse_old_percentages": true
+  },
+  "supplier_facility": {
+    "committed": 15.7,
+    "rate": 0.055,
+    "secured": true,
+    "draw_deadline": "2029-03-29",
+    "amortization_years": 5,
+    "undrawn_balance_not_added_to_debt": true
+  },
+  "liquidity": {
+    "working_capital": -2.0500000000000043,
+    "cash_change_vs_aug": -2.3389999999999986,
+    "current_borrowings": 9.924,
+    "restricted_cash": 2.5720000000000027,
+    "h2_proxy_after_fcf_and_two_dividends": 26.628057103
+  },
+  "capex_ocf_audit": {
+    "capex_midpoint": 92.5,
+    "remaining_capex_at_midpoint": 33.176,
+    "implied_annual_ocf": 57.68600000000001,
+    "implied_remaining_ocf": 28.176000000000002,
+    "old_ratio_operating_ocf_proxy": 36.39173,
+    "residual_other_wc_or_operating_assumption_difference": 21.294270000000004,
+    "two_q2_ocf": 12.814,
+    "fy27_vs_old_fcf_difference": -0.13399999999999324
+  }
+}

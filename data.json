@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-15T04:01:10.429Z",
+  "updatedAt": "2026-12-15T09:46:49.295789Z",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -1395,60 +1395,69 @@
     {
       "name": "甲骨文",
       "code": "ORCL.US",
-      "price": 99.95,
+      "price": 101.35,
       "currency": "$",
-      "note": "2026-11-02｜2027财年一季报及新指引后重估",
+      "note": "2026-12-15｜2027财年二季报后重估",
       "group": "Trading 212",
-      "low1": 172.08,
-      "high1": 187.04,
-      "low2": 129.43,
-      "high2": 259.61,
+      "low1": 170.85,
+      "high1": 185.71,
+      "low2": 128.51,
+      "high2": 257.76,
       "memo": "",
-      "valuationDate": "2026-11-02",
-      "valuationCenter": 179.56,
-      "valuationReport": "reports/ORCL-20261102.html",
-      "valuationMethod": "FY2028股东盈利代理×23–25倍PE，按股权成本折现至估值日",
+      "valuationDate": "2026-12-15",
+      "valuationCenter": 178.28085257807703,
+      "valuationReport": "reports/ORCL-20261215.html",
+      "valuationMethod": "FY2028扣SBC盈利代理×23–25倍PE，按股权成本折现；保留旧保守股数口径",
       "valuationScenarios": {
         "bear": {
-          "price": 129.43159749983914,
-          "eps": 9.058003480306903,
+          "price": 128.51078123336387,
+          "eps": 9.000517670919796,
           "exitMultiple": 17.3,
-          "horizon": 1.5770020533880904
+          "horizon": 1.45927446954141,
+          "condition": "同一FY2028盈利×17.3倍，历史低年末点附近的倍数压力；非破产情景或股价下限"
         },
         "base": {
-          "price": 179.5582855489098,
-          "eps": 9.058003480306903,
+          "price": 178.28085257807703,
+          "eps": 9.000517670919796,
           "exitMultiple": 24,
-          "horizon": 1.5770020533880904
+          "horizon": 1.45927446954141,
+          "condition": "FY2028共识兑现、扣SBC后盈利×24倍；股数代理未完全验证"
         },
         "bull": {
-          "price": 259.6113545227987,
-          "eps": 9.058003480306903,
+          "price": 257.76439935246975,
+          "eps": 9.000517670919796,
           "exitMultiple": 34.7,
-          "horizon": 1.5770020533880904
+          "horizon": 1.45927446954141,
+          "condition": "同一FY2028盈利×34.7倍的乐观倍数参照；非已验证历史牛档"
         }
       },
       "valuationDcf": {
-        "base": 133.4925682974469,
-        "beforeFinancing": 133.63014888302533,
-        "stress": 57.34199444164792,
-        "optimistic": 162.47028073123172,
-        "terminalShare": 0.6770340703101223,
-        "wacc": 0.10620538078829521,
-        "label": "最新指引兑现条件下的经济现金流估值"
+        "base": 113.8387617117062,
+        "stress": 45.687130355409366,
+        "optimistic": 140.42850974702006,
+        "terminalShare": 0.6125159784164893,
+        "wacc": 0.11548888743015871,
+        "label": "指引兑现条件下经济现金流参照；与盈利法分开，不平均",
+        "balanceDate": "2026-11-30",
+        "staleBridgeItems": [
+          "finance lease balance",
+          "preferred book value",
+          "NCI",
+          "non-operating investment book proxy"
+        ]
       },
-      "valuationCaveat": "H为FY2028共识兑现后的盈利估值；Z为同一盈利的17.3–34.7倍情景外沿。DCF基准133.49美元/股另列。11月2日拟股债融资尚未定价；供应商融资设备投入仍有未验证项，压力档不是股价底线。",
-      "priceSource": "Yahoo extended-hours chart",
-      "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-15T00:59:57.000Z",
-      "priceObservedAt": "2026-12-15T04:01:07.809Z",
-      "priceSession": "post",
-      "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
-      "priceTimestampPrecision": "second",
+      "valuationCaveat": "H/Z是FY2028共识兑现后的条件盈利参照，沿用旧保守股数法，可能重复摊薄；不是保证区间。DCF基准113.84、经营压力45.69美元/股另列。新10-Q未披露，租赁/优先股等暂沿用旧附注；RPO期限与设备经济投入未核完整。",
+      "priceSource": "Nasdaq last sale",
+      "priceSourceUrl": "https://api.nasdaq.com/api/quote/ORCL/info?assetclass=stocks",
+      "priceAsOf": "2026-12-15T09:45:00.000Z",
+      "priceObservedAt": "2026-12-15T09:45:17.280Z",
+      "priceSession": "pre",
+      "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
+      "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "ORCL",
         "currency": "USD",
-        "price": 99.951
+        "price": 101.3499
       },
       "priceFx": {
         "from": "USD",
@@ -1460,7 +1469,47 @@
       "priceRegularQuote": {
         "price": 98.6,
         "currency": "USD",
-        "asOf": "2026-12-14T21:04:46.000Z"
+        "asOf": "2026-12-14T21:04:46Z"
+      },
+      "valuationReviewDate": "2026-12-15",
+      "valuationModelAsOf": "2026-12-15",
+      "valuationRangesAsOf": "2026-12-15",
+      "valuationCurrency": "USD",
+      "valuationStatus": "conditional",
+      "valuationConfidence": "低至中低；新10-Q尚未披露，FY2028共识股数及历史倍数适用性待核",
+      "valuationPublishedAsOfficial": false,
+      "valuationPublicationState": "earnings-release-conditional",
+      "valuationModel": "reports/ORCL-20261215-model.json",
+      "valuationH": {
+        "low": 170.85,
+        "high": 185.71,
+        "exactUSD": [
+          170.85248372065718,
+          185.70922143549691
+        ],
+        "center": 178.28085257807703,
+        "eps": 9.000517670919796,
+        "multiples": [
+          23,
+          25
+        ],
+        "horizon": 1.45927446954141,
+        "ke": 0.1406013752201041,
+        "definition": "沿用原网站盈利条件主锚；可能重复摊薄共识，不是已验证合理价值"
+      },
+      "valuationAlternativeEPS": {
+        "band": [
+          177.04963891877273,
+          192.4452596943182
+        ],
+        "center": 184.74744930654546,
+        "role": "股数口径敏感性，不替换主锚"
+      },
+      "security": {
+        "type": "ordinary-share",
+        "listing": "NYSE ORCL",
+        "currency": "USD",
+        "unitsPerOrdinaryShare": 1
       }
     },
     {

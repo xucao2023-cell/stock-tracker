@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-15",
+  "source_period": "2026-11-30",
+  "http_status": {
+    "submissions.json": 200,
+    "earnings_release.html": 404,
+    "earnings_tables.pdf": 200,
+    "earnings_slides.pdf": 200,
+    "forecast.html": 200,
+    "release_sec.html": 403,
+    "release_ir.html": 403,
+    "earnings_8k.html": 403,
+    "quote_nasdaq.json": 200,
+    "quote.json": 200,
+    "tnx.json": 200,
+    "prices_ORCL.json": 200,
+    "prices_SPY.json": 200,
+    "prices_IGV.json": 200,
+    "damodaran.html": 200
+  },
+  "web_tool_verified": [
+    "SEC 8-K and exhibit 99.1",
+    "official earnings release",
+    "official PDF tables and slides",
+    "forecast page"
+  ],
+  "files": {
+    "damodaran.html": {
+      "bytes": 17241,
+      "sha256": "333ede56d19b73066e96ee82c099295281334c4ed4f765869f0d2bf19ce9e626"
+    },
+    "damodaran.txt": {
+      "bytes": 7725,
+      "sha256": "5c690baf1d357682dd4bb2bcc4449bb1139ce8e486c705163074d2c8551a96fe"
+    },
+    "earnings_8k.html": {
+      "bytes": 4818,
+      "sha256": "4e01264eae08982cd830f66f2b26d2ace68d0515c207bf434485a9e87c4e2223"
+    },
+    "earnings_release.html": {
+      "bytes": 51985,
+      "sha256": "5b6c990fc2a56bde7a2091831eb140f3ed893ef546d8e57f22302246e7daed48"
+    },
+    "earnings_slides.pdf": {
+      "bytes": 1210380,
+      "sha256": "cb754635ed60b26134ba10bb5a1e2405e8cb9701aa88f6be5c2eec7bc814b155"
+    },
+    "earnings_slides.txt": {
+      "bytes": 16865,
+      "sha256": "20423d1913a2fe6f41412fd40668555b5fc032624a2488d7bd627b619ded8c90"
+    },
+    "earnings_tables.pdf": {
+      "bytes": 156458,
+      "sha256": "e8300eaec178b64d536f845d8038119d3402a2d0dd224a1081af95823db421ed"
+    },
+    "earnings_tables.txt": {
+      "bytes": 59785,
+      "sha256": "be4c69ef044498bcd7c9dc97259232a6a2db0302dfc7f70e64bc5fdf0aca12a1"
+    },
+    "forecast.html": {
+      "bytes": 171311,
+      "sha256": "d8b1afd07361c1dc84f5f966ebced9e4b6c2fabae055dab6ba560ee071182465"
+    },
+    "forecast.txt": {
+      "bytes": 5243,
+      "sha256": "c55b94aae841133251b64d4b4ac108753b73c22d6879b4a3348a608bb1545446"
+    },
+    "prices_IGV.json": {
+      "bytes": 18428,
+      "sha256": "941f1882a4d79538be31b9ecaab6a34a28edda38000954d97aabe1fec571210c"
+    },
+    "prices_ORCL.json": {
+      "bytes": 18367,
+      "sha256": "500e217798ac4a4b6a7eabba4a25e8cebca165ed1cc154fc331dda6f62043f27"
+    },
+    "prices_SPY.json": {
+      "bytes": 18288,
+      "sha256": "12965a5babde12a8fb0b2a075b845526ad2e04050a071287801cad53b773f842"
+    },
+    "quote.json": {
+      "bytes": 56597,
+      "sha256": "b8ed69fb50adcabb54d6003a7750d711b37c1a9d3f275a28ceda7ef7367265de"
+    },
+    "quote_nasdaq.json": {
+      "bytes": 1070,
+      "sha256": "ea484b8d3fc618f49e0331b69f89eafb8f257967392e2246ec65947b26f34532"
+    },
+    "release_ir.html": {
+      "bytes": 5567,
+      "sha256": "24969acea3aa6f4a2f9b05e4e20d76385e11381d99e9d38e96e1cedcc0e4c38c"
+    },
+    "release_sec.html": {
+      "bytes": 4818,
+      "sha256": "a70e66a5781b424ceb44105d18db79f6ed66345d5b959ad85a4f5325e4d8d417"
+    },
+    "slide_17.png": {
+      "bytes": 47688,
+      "sha256": "2b6a36b4e5c808634d4df20d26b0b6595557ce6e548d285cce145da22ad6085c"
+    },
+    "slide_18.png": {
+      "bytes": 41272,
+      "sha256": "4f5c3175fee9af56320679652e31963242964df1ca7134b89c361f78566216e1"
+    },
+    "submissions.json": {
+      "bytes": 158655,
+      "sha256": "e070fce4a571482c1055b3eba518f1ab9960ba669835d4f2ebb35da05c2177af"
+    },
+    "tnx.json": {
+      "bytes": 3276,
+      "sha256": "c56668f99e738f8dc107b79f7ff865f67701ed72e698c747797a2c881cf87322"
+    },
+    "web_verified_notes.md": {
+      "bytes": 2100,
+      "sha256": "a9ed7f3642beb7716ce4f89f8bf18cbd154af07a7f603fa69da28684895c95a4"
+    }
+  }
+}

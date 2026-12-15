@@ -1,0 +1,165 @@
+{
+  "workbook_formula_comparisons": [
+    {
+      "sheet": "Cashflows",
+      "row": 2,
+      "error": 0.0
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 3,
+      "error": 3.552713678800501e-15
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 4,
+      "error": -7.105427357601002e-15
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 5,
+      "error": 7.105427357601002e-15
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 6,
+      "error": 3.552713678800501e-15
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 7,
+      "error": 0.0
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 8,
+      "error": 3.552713678800501e-15
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 9,
+      "error": -3.552713678800501e-15
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 10,
+      "error": 3.552713678800501e-15
+    },
+    {
+      "sheet": "Cashflows",
+      "row": 11,
+      "error": 0.0
+    },
+    {
+      "sheet": "DCF",
+      "row": 2,
+      "error": 0.0
+    },
+    {
+      "sheet": "DCF",
+      "row": 3,
+      "error": 3.552713678800501e-15
+    },
+    {
+      "sheet": "DCF",
+      "row": 4,
+      "error": 0.0
+    },
+    {
+      "sheet": "DCF",
+      "row": 5,
+      "error": 1.1368683772161603e-13
+    },
+    {
+      "sheet": "DCF",
+      "row": 6,
+      "error": 0.0
+    },
+    {
+      "sheet": "DCF",
+      "row": 7,
+      "error": -2.842170943040401e-14
+    },
+    {
+      "sheet": "DCF",
+      "row": 8,
+      "error": 5.684341886080802e-14
+    },
+    {
+      "sheet": "DCF",
+      "row": 9,
+      "error": 0.0
+    },
+    {
+      "sheet": "DCF",
+      "row": 10,
+      "error": 5.684341886080802e-14
+    },
+    {
+      "sheet": "DCF",
+      "row": 11,
+      "error": -5.684341886080802e-14
+    },
+    {
+      "sheet": "DCF",
+      "row": 12,
+      "error": 0.0
+    },
+    {
+      "sheet": "DCF",
+      "row": 13,
+      "error": -2.7755575615628914e-17
+    },
+    {
+      "sheet": "DCF",
+      "row": 14,
+      "error": 0.0
+    },
+    {
+      "sheet": "DCF",
+      "row": 15,
+      "error": -7.105427357601002e-15
+    },
+    {
+      "sheet": "DCF",
+      "row": 16,
+      "error": -1.3877787807814457e-17
+    },
+    {
+      "sheet": "Earnings",
+      "row": 2,
+      "error": 0.0
+    },
+    {
+      "sheet": "Earnings",
+      "row": 3,
+      "error": 8.881784197001252e-16
+    },
+    {
+      "sheet": "Earnings",
+      "row": 4,
+      "error": 0.0
+    },
+    {
+      "sheet": "Earnings",
+      "row": 5,
+      "error": 2.842170943040401e-14
+    },
+    {
+      "sheet": "Earnings",
+      "row": 6,
+      "error": -2.842170943040401e-14
+    },
+    {
+      "sheet": "Earnings",
+      "row": 7,
+      "error": 2.842170943040401e-14
+    }
+  ],
+  "old_dcf_replay_error": 0.0,
+  "h1_ocf_line_sum": 29.51,
+  "q2_net_cash_outlay_verified": true,
+  "h1_net_cash_outlay_verified": true,
+  "latest_10q_not_yet_in_snapshot": true,
+  "old_models_preserved": true
+}

@@ -16,6 +16,19 @@ test('Nasdaq premarket last sale replaces its prior regular close', () => {
   const quote = parseNasdaqInfo(nasdaq(),'ON',now);
   assert.equal(quote.price,61.2); assert.equal(quote.session,'pre'); assert.equal(quote.marketTime,preTime);
 });
+test('Nasdaq timestamped global-session trade supersedes the prior postmarket quote', () => {
+  const payload = nasdaq('Dec 15, 2026 1:34 AM ET','$101.5934');
+  payload.data.marketStatus = 'Global Trading Session';
+  const instant = Date.parse('2026-12-15T06:35:00Z');
+  const quote = parseNasdaqInfo(payload,'ON',instant);
+  assert.equal(quote.session,'overnight');
+  assert.equal(quote.marketTime,Date.parse('2026-12-15T06:34:00Z')/1000);
+  assert.equal(quote.price,101.5934);
+  const prior={symbol:'ON',currency:'USD',price:99.951,marketTime:Date.parse('2026-12-15T00:59:57Z')/1000};
+  assert.equal(selectLatestQuote([quote,prior],instant),quote);
+  payload.data.marketStatus='Closed';
+  assert.notEqual(parseNasdaqInfo(payload,'ON',instant)?.session,'overnight');
+});
 test('Yahoo null bars are ignored while its premarket point wins over regular close', () => {
   const quote = parseYahooChart(chart({timestamp:[preTime,preTime+60],close:[62,null]}),'ON',now);
   assert.equal(quote.price,62); assert.equal(quote.session,'pre');

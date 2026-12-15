@@ -1,0 +1,19 @@
+{
+  "symbol": "ORCL",
+  "currency": "USD",
+  "price": 101.3499,
+  "marketTime": 1797327900,
+  "session": "pre",
+  "source": "Nasdaq last sale",
+  "sourceUrl": "https://api.nasdaq.com/api/quote/ORCL/info?assetclass=stocks",
+  "timestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
+  "timestampPrecision": "minute",
+  "sourceReportedRealTime": true,
+  "priority": 70,
+  "regularQuote": {
+    "price": 98.6,
+    "marketTime": 1797282286
+  },
+  "observedAt": "2026-12-15T09:45:17.280Z",
+  "marketTimeISO": "2026-12-15T09:45:00.000Z"
+}

@@ -59,6 +59,8 @@ export function parseNasdaqInfo(payload, symbol, now = Date.now()) {
     const marketTime = parseEtTimestamp(row.lastTradeTimestamp);
     if (!positive(marketTime)) continue;
     let session = /^Closed at/i.test(row.lastTradeTimestamp) ? 'regular' : sessionAt(marketTime);
+    // Nasdaq also reports overnight last sales outside the 04:00–20:00 ET window.
+    if (!session && key === 'primaryData' && /global trading session/i.test(data.marketStatus || '')) session = 'overnight';
     if (key === 'primaryData' && /after.?hours/i.test(data.marketStatus || '') && session === 'regular' && parts(marketTime * 1000).hour === 16) session = 'post';
     if (!session) continue;
     candidates.push({symbol,currency:'USD',price,marketTime,session,source:'Nasdaq last sale',
