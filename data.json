@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-16T06:51:00.312Z",
+  "updatedAt": "2026-12-16T07:14:01.614Z",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -1073,7 +1073,7 @@
       "currency": "¥",
       "note": "2026-10-20｜2026年中报后重估",
       "memo": "基于26年中报，小心价格战",
-      "group": "A股",
+      "group": "watch_A股",
       "valuationDate": "2026-10-20"
     },
     {
@@ -1387,7 +1387,7 @@
       "price": 112.71,
       "currency": "€",
       "note": "2026-10-15｜2027财年二季报后重估",
-      "group": "watch_TR",
+      "group": "Trade Republic",
       "low1": 143.22,
       "high1": 174.54,
       "low2": 59.08,
