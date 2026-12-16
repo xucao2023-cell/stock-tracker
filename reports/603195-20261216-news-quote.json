@@ -1,0 +1,14 @@
+{
+  "symbol": "603195.SH",
+  "currency": "CNY",
+  "price": 42.81,
+  "name": "公牛集团",
+  "marketTime": 1797403476,
+  "source": "Tencent A-share native CNY quote",
+  "sourceUrl": "https://qt.gtimg.cn/q=sh603195",
+  "timestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
+  "timestampPrecision": "second",
+  "session": "regular",
+  "marketTimeISO": "2026-12-16T06:44:36.000Z",
+  "observedAt": "2026-12-16T06:44:40.137179+00:00"
+}

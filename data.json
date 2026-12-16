@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-16T03:08:00.358Z",
+  "updatedAt": "2026-12-16T06:45:48.717528+00:00",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -939,13 +939,13 @@
       "high1": 41,
       "low2": 29.89,
       "high2": 46.9,
-      "price": 43,
+      "price": 42.81,
       "currency": "¥",
-      "note": "2026-11-02｜2026年三季报后重估",
+      "note": "2026-12-16｜2026年三季报后新闻复核",
       "memo": "26年半年报后",
       "group": "A股",
       "valuationDate": "2026-11-02",
-      "valuationReport": "reports/603195-20261102.html",
+      "valuationReport": "reports/603195-20261216-news.html",
       "valuationCenter": 38,
       "valuationScenarios": {
         "bear": {
@@ -967,7 +967,48 @@
         "pe": 14,
         "label": "报告已列示的14倍额外压力测试，作为Z下沿"
       },
-      "valuationCaveat": "H为合理判断带；Z下沿采用报告已列的14倍压力测试29.89元/股，上沿为恢复情景46.90元/股。历史分位熊档35.44元/股另列，不是价格底线。艾伏对价及并表利润未核实。"
+      "valuationCaveat": "H32–41、中枢38、Z29.89–46.90元/股沿用2026-11-02。12月16日新闻增量未改变正常化盈利或倍数；海外储能贡献、艾伏对价及并表利润未验证，资本成本和历史分位未刷新，非全套重估。",
+      "valuationReviewDate": "2026-12-16",
+      "valuationModelAsOf": "2026-11-02",
+      "valuationRangesAsOf": "2026-11-02",
+      "valuationCurrency": "CNY",
+      "valuationStatus": "conditional",
+      "valuationPublicationState": "baseline-retained-with-news-review",
+      "valuationConfidence": "新闻增量复核；未更新完整资本成本、历史倍数及现金桥梁，原H/Z仅条件性保留",
+      "valuationPublishedAsOfficial": false,
+      "valuationBaselineReport": "reports/603195-20261102.html",
+      "valuationNewsReview": {
+        "date": "2026-12-16",
+        "baselineChanged": false,
+        "buybackCashCNY100m": 0.169019,
+        "cashOnlyDeltaCNYPerShare": -0.009372002220001032,
+        "oneCNY100mProfitSensitivity": 0.9980892086689578
+      },
+      "security": {
+        "type": "ordinary-share",
+        "listing": "SSE 603195",
+        "currency": "CNY",
+        "unitsPerOrdinaryShare": 1
+      },
+      "priceSource": "Tencent A-share native CNY quote",
+      "priceSourceUrl": "https://qt.gtimg.cn/q=sh603195",
+      "priceAsOf": "2026-12-16T06:44:36.000Z",
+      "priceObservedAt": "2026-12-16T06:44:40.137179+00:00",
+      "priceSession": "regular",
+      "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
+      "priceTimestampPrecision": "second",
+      "priceNative": {
+        "symbol": "603195.SH",
+        "currency": "CNY",
+        "price": 42.81
+      },
+      "priceFx": {
+        "from": "CNY",
+        "to": "CNY",
+        "rate": 1,
+        "date": null,
+        "source": "Same currency; no conversion"
+      }
     },
     {
       "name": "格力电器",

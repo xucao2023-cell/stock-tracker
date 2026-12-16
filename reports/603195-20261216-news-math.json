@@ -1,0 +1,12 @@
+{
+  "normalized_ni_100m_CNY": 38.504205685399995,
+  "shares_100m": 18.03446009,
+  "PE": 18,
+  "PE_price": 38.43063218296766,
+  "one_100m_profit_sensitivity_CNY_share": 0.9980892086689578,
+  "buyback_increment_100m_CNY": 0.169019,
+  "cash_only_change_CNY_share": -0.009372002220001032,
+  "additional_shares_100m": 0.004233,
+  "old_DCF_less_cash_only": 36.04226265936366,
+  "one_PE_turn_sensitivity_CNY_share": 2.1350351212759815
+}

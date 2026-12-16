@@ -315,8 +315,8 @@ async function main() {
           skipped++;
           continue;
         }
-        if (s.code === '600900.SH' && !canReplaceAQuote(s, got)) {
-          report.push('600900.SH SKIP (wrong A-share security/currency or older quote timestamp)');
+        if (['600900.SH', '603195.SH'].includes(s.code) && !canReplaceAQuote(s, got)) {
+          report.push(`${s.code} SKIP (wrong A-share security/currency or older quote timestamp)`);
           skipped++;
           continue;
         }
@@ -404,7 +404,7 @@ async function main() {
       }
     }
 
-    const preciseEuroQuote = usStock || s.code.endsWith('.HK') || ['BMW.DE', 'WAF.DE', 'LITE.US', 'LITE', '600900.SH'].includes(s.code);
+    const preciseEuroQuote = usStock || s.code.endsWith('.HK') || ['BMW.DE', 'WAF.DE', 'LITE.US', 'LITE', '600900.SH', '603195.SH'].includes(s.code);
     const formatted = preciseEuroQuote ? String(Math.round(newPrice * 100) / 100) : formatPriceLikeOriginal(newPrice, oldPrice);
     const parsedFormatted = preciseEuroQuote ? Number(formatted) : (isInt(oldPrice) ? parseInt(formatted, 10) : parseFloat(formatted));
     report.push(
@@ -412,7 +412,7 @@ async function main() {
     );
     if (!DRY_RUN) {
       s.price = parsedFormatted;
-      if (s.code === '600900.SH') {
+      if (['600900.SH', '603195.SH'].includes(s.code)) {
         const q = tencentPrices[toTencentCode(s.code)];
         s.priceSource = q.source;
         s.priceSourceUrl = q.sourceUrl;
@@ -423,7 +423,7 @@ async function main() {
         s.priceTimestampPrecision = q.timestampPrecision;
         s.priceNative = {symbol:q.symbol,currency:'CNY',price:q.price};
         s.priceFx = {from:'CNY',to:'CNY',rate:1,date:null,source:'Same currency; no conversion'};
-        console.log(`[cypc-quote] symbol=${q.symbol} currency=CNY price=${s.price} asof=${s.priceAsOf} source=${q.source}`);
+        console.log(`[${s.code === '603195.SH' ? 'gongniu-quote' : 'cypc-quote'}] symbol=${q.symbol} currency=CNY price=${s.price} asof=${s.priceAsOf} source=${q.source}`);
       }
       if (s.code.endsWith('.HK')) {
         const q = tencentPrices[toTencentCode(s.code)], pair = needsFxConversion(s);
