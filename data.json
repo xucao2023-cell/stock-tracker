@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-16T18:19:13.954Z",
+  "updatedAt": "2026-12-16T18:19:20.334Z",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -233,7 +233,7 @@
     {
       "name": "Airbus",
       "code": "AIR.PA",
-      "price": 196,
+      "price": 195,
       "currency": "€",
       "note": "2026-10-13｜2026年中报后重估",
       "group": "Trade Republic",
@@ -1209,7 +1209,7 @@
       "high1": 59,
       "low2": 50,
       "high2": 63,
-      "price": 60,
+      "price": 61,
       "currency": "€",
       "note": "2026-10-31｜2026年三季度经营公告后复核",
       "memo": "26年半年报后的估值",
@@ -1223,7 +1223,7 @@
       "high1": 1500,
       "low2": 970,
       "high2": 1660,
-      "price": 1221,
+      "price": 1226,
       "currency": "€",
       "note": "2026-10-20｜2026年三季报后估值复核",
       "memo": "",
