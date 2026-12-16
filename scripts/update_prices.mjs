@@ -158,7 +158,7 @@ async function fetchTencentBatch(tencentSymbols) {
     if (/^hk\d{5}$/.test(sym)) {
       const quote = readTencentHkQuote(sym, fields);
       if (quote) out[sym] = quote;
-    } else if (sym === 'sh600900') {
+    } else if (['sh600900', 'sh603195'].includes(sym)) {
       const quote = readTencentAQuote(sym, fields);
       if (quote) out[sym] = quote;
     } else {
