@@ -1,7 +1,7 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-17T14:36:50.341Z",
+  "updatedAt": "2026-12-17T23:39:32.057476Z",
   "stocks": [
     {
       "name": "腾讯控股",
@@ -247,52 +247,52 @@
     {
       "name": "美光科技",
       "code": "MU.US",
-      "price": 762.55,
+      "price": 741.99,
       "currency": "€",
-      "note": "2026-11-19｜2026财年年报后修正",
+      "note": "2026-12-18｜2027财年一季报后复核",
       "group": "Trade Republic",
-      "low1": 661.28,
-      "high1": 824.64,
-      "low2": 393.45,
-      "high2": 1442.41,
+      "low1": 682.96,
+      "high1": 850.37,
+      "low2": 402.89,
+      "high2": 1477.02,
       "memo": "26年中报后估值",
-      "valuationDate": "2026-11-19",
-      "priceSource": "Yahoo extended-hours chart; Frankfurter/ECB conversion to EUR",
-      "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-17T14:33:58.000Z",
-      "priceObservedAt": "2026-12-17T14:36:46.210Z",
-      "priceSession": "regular",
-      "priceTimestampType": "Regular-market quote time",
-      "priceTimestampPrecision": "second",
+      "valuationDate": "2026-12-18",
+      "priceSource": "Nasdaq last sale; Frankfurter/ECB conversion to EUR",
+      "priceSourceUrl": "https://api.nasdaq.com/api/quote/MU/info?assetclass=stocks",
+      "priceAsOf": "2026-12-17T23:35:00.000Z",
+      "priceObservedAt": "2026-12-17T23:39:31.553050Z",
+      "priceSession": "post",
+      "priceTimestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
+      "priceTimestampPrecision": "minute",
       "priceNative": {
         "symbol": "MU",
         "currency": "USD",
-        "price": 816.236
+        "price": 794.7501
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.93423,
-        "date": "2026-12-16",
+        "rate": 0.93362,
+        "date": "2026-12-17",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 816.236,
+        "price": 859.81,
         "currency": "USD",
-        "asOf": "2026-12-17T14:33:58.000Z"
+        "asOf": "2026-12-17T21:00:00.000Z"
       },
-      "valuationCenter": 732.75,
+      "valuationCenter": 756.2,
       "valuationCurrency": "EUR",
       "valuationStatus": "conditional",
-      "valuationConfidence": "中低；用户指定的原模型修正版，长期折现率与正常化盈利依据仍有限",
-      "valuationReport": "reports/MU-20261119-corrected.html",
-      "valuationMethod": "原10年FCFF＋Gordon终值；修正经营营运资金与既存税款；基准WACC11%",
-      "valuationCaveat": "803.67美元/股是沿用原经营预测与11%折现率的修正模型值。H为10%–12%敏感性，Z为原熊牛情景逐项修正；历史倍数与存储同行Beta等缺口保留，非全检查单验证的合理价值。",
+      "valuationConfidence": "中低；近期经营假设更新，现金/实际回购股数/折现时点未滚动；长期参数缺口保留",
+      "valuationReport": "reports/MU-20261218-operating.html",
+      "valuationMethod": "原10年FCFF＋Gordon终值；FY2027近期经营平推更新；H按10%–12%美元WACC，Z沿用原熊牛美元情景",
+      "valuationCaveat": "809.96美元/股为用户指定的近期经营更新条件参考。现金、实际回购股数与折现时点未滚动；H重算，Z沿用11月19日熊牛美元情景仅换汇。不是完整截至12月18日重估；历史倍数/长期Beta和正常化盈利缺口保留。",
       "valuationArchivedReport": "reports/MU-20261118.html",
-      "valuationReviewDate": "2026-11-19",
+      "valuationReviewDate": "2026-12-18",
       "valuationPublishedAsOfficial": false,
-      "valuationPublicationState": "user-selected-corrected-reference",
-      "valuationReviewReason": "用户明确选择803.67美元/股修正版，恢复原模型修正后的条件参考展示；不恢复已撤回的17.1%新模型正式基准。",
+      "valuationPublicationState": "user-requested-partial-operating-update",
+      "valuationReviewReason": "用户要求将刚测算的经营更新对照值同步网站1；限定范围发布，未将部分更新宣称为完整重估。",
       "valuationWithdrawnSnapshot": {
         "status": "withdrawn",
         "date": "2026-11-18",
@@ -365,75 +365,187 @@
         "valuationModel": "reports/MU-20261118-model.json"
       },
       "valuationActiveRangesCleared": false,
-      "valuationModel": "reports/MU-20261119-corrected-model.json",
+      "valuationModel": "reports/MU-20261218-operating-model.json",
       "valuationFx": {
-        "date": "2026-11-18",
+        "date": "2026-12-17",
         "base": "EUR",
         "quote": "USD",
-        "rate": 1.0968,
+        "rate": 1.0711,
         "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
         "formula": "EUR/share = USD/share / USD_per_EUR"
       },
       "valuationSourceUSD": {
-        "low1": 725.2959791080232,
-        "high1": 904.4701895683808,
+        "base": 809.964743576089,
+        "low1": 731.5175552867169,
+        "high1": 910.8296948578384,
         "low2": 431.531743160169,
         "high2": 1582.0371435388843,
-        "base": 803.674934892217,
-        "dcf": 803.674934892217
+        "dcf": 809.964743576089
       },
       "valuationH": {
-        "low": 661.28,
-        "high": 824.64,
-        "center": 732.75,
+        "low": 682.96,
+        "high": 850.37,
+        "center": 756.2,
         "waccLowBound": 0.12,
         "waccCenter": 0.11,
         "waccHighBound": 0.1,
-        "definition": "同一原基准经营路径，12%/11%/10%折现率敏感性；不是恢复旧750–1050美元判断带"
+        "definition": "更新后的基准经营路径，12%/11%/10%利率敏感性；原现金、股数与折现时点保持不变"
       },
       "valuationScenarios": {
         "Z_low": {
-          "valueEUR": 393.45,
+          "valueEUR": 402.89,
           "valueUSD": 431.531743160169,
           "wacc": 0.11,
           "g": 0.025,
           "incrementalROIC": 0.12,
           "terminalNOPAT_USD_billion": 61.051249999999996,
           "terminalMultiple": 9.546568627450979,
-          "explicitYears": 10
+          "explicitYears": 10,
+          "price": 402.89,
+          "operatingAsOf": "2026-11-19",
+          "condition": "沿用原熊档美元经营假设；仅以新固定汇率换算，未按新财报重建"
         },
         "base": {
-          "price": 732.75,
-          "valueEUR": 732.75,
-          "valueUSD": 803.674934892217,
+          "price": 756.2,
+          "valueEUR": 756.2,
+          "valueUSD": 809.964743576089,
           "wacc": 0.11,
           "g": 0.03,
           "incrementalROIC": 0.15,
           "terminalNOPAT_USD_billion": 106.47,
           "terminalMultiple": 10.3,
-          "explicitYears": 10
+          "explicitYears": 10,
+          "condition": "近期经营平推条件参考；未完成现金/股数/时点滚动"
         },
         "Z_high": {
-          "valueEUR": 1442.41,
+          "valueEUR": 1477.02,
           "valueUSD": 1582.0371435388843,
           "wacc": 0.11,
           "g": 0.035,
           "incrementalROIC": 0.18,
           "terminalNOPAT_USD_billion": 221.98149999999998,
           "terminalMultiple": 11.116666666666667,
-          "explicitYears": 10
+          "explicitYears": 10,
+          "price": 1477.02,
+          "operatingAsOf": "2026-11-19",
+          "condition": "沿用原牛档美元经营假设；仅以新固定汇率换算，未按新财报重建"
         }
       },
       "valuationDcf": {
-        "valueUSD": 803.674934892217,
-        "valueEUR": 732.75,
+        "valueUSD": 809.964743576089,
+        "valueEUR": 756.2,
         "wacc": 0.11,
-        "terminalShare": 0.43682864517430425,
+        "terminalShare": 0.43328390626062957,
         "g": 0.03,
-        "incrementalROIC": 0.15
+        "incrementalROIC": 0.15,
+        "role": "partial-operating-reference"
       },
-      "valuationModelAsOf": "2026-11-18",
-      "valuationForecastVintage": "2026-10-15"
+      "valuationModelAsOf": "2026-12-18-partial-operating-update",
+      "valuationForecastVintage": "FY2027base-updated; FY2028-2036andZ-retained-from-original",
+      "valuationPreviousReferenceSnapshot": {
+        "valuationDate": "2026-11-19",
+        "valuationCenter": 732.75,
+        "valuationCurrency": "EUR",
+        "valuationStatus": "conditional",
+        "valuationConfidence": "中低；用户指定的原模型修正版，长期折现率与正常化盈利依据仍有限",
+        "valuationReport": "reports/MU-20261119-corrected.html",
+        "valuationMethod": "原10年FCFF＋Gordon终值；修正经营营运资金与既存税款；基准WACC11%",
+        "valuationCaveat": "803.67美元/股是沿用原经营预测与11%折现率的修正模型值。H为10%–12%敏感性，Z为原熊牛情景逐项修正；历史倍数与存储同行Beta等缺口保留，非全检查单验证的合理价值。",
+        "valuationArchivedReport": "reports/MU-20261118.html",
+        "valuationReviewDate": "2026-11-19",
+        "valuationPublishedAsOfficial": false,
+        "valuationPublicationState": "user-selected-corrected-reference",
+        "valuationReviewReason": "用户明确选择803.67美元/股修正版，恢复原模型修正后的条件参考展示；不恢复已撤回的17.1%新模型正式基准。",
+        "valuationActiveRangesCleared": false,
+        "valuationModel": "reports/MU-20261119-corrected-model.json",
+        "valuationFx": {
+          "date": "2026-11-18",
+          "base": "EUR",
+          "quote": "USD",
+          "rate": 1.0968,
+          "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+          "formula": "EUR/share = USD/share / USD_per_EUR"
+        },
+        "valuationSourceUSD": {
+          "low1": 725.2959791080232,
+          "high1": 904.4701895683808,
+          "low2": 431.531743160169,
+          "high2": 1582.0371435388843,
+          "base": 803.674934892217,
+          "dcf": 803.674934892217
+        },
+        "valuationH": {
+          "low": 661.28,
+          "high": 824.64,
+          "center": 732.75,
+          "waccLowBound": 0.12,
+          "waccCenter": 0.11,
+          "waccHighBound": 0.1,
+          "definition": "同一原基准经营路径，12%/11%/10%折现率敏感性；不是恢复旧750–1050美元判断带"
+        },
+        "valuationScenarios": {
+          "Z_low": {
+            "valueEUR": 393.45,
+            "valueUSD": 431.531743160169,
+            "wacc": 0.11,
+            "g": 0.025,
+            "incrementalROIC": 0.12,
+            "terminalNOPAT_USD_billion": 61.051249999999996,
+            "terminalMultiple": 9.546568627450979,
+            "explicitYears": 10
+          },
+          "base": {
+            "price": 732.75,
+            "valueEUR": 732.75,
+            "valueUSD": 803.674934892217,
+            "wacc": 0.11,
+            "g": 0.03,
+            "incrementalROIC": 0.15,
+            "terminalNOPAT_USD_billion": 106.47,
+            "terminalMultiple": 10.3,
+            "explicitYears": 10
+          },
+          "Z_high": {
+            "valueEUR": 1442.41,
+            "valueUSD": 1582.0371435388843,
+            "wacc": 0.11,
+            "g": 0.035,
+            "incrementalROIC": 0.18,
+            "terminalNOPAT_USD_billion": 221.98149999999998,
+            "terminalMultiple": 11.116666666666667,
+            "explicitYears": 10
+          }
+        },
+        "valuationDcf": {
+          "valueUSD": 803.674934892217,
+          "valueEUR": 732.75,
+          "wacc": 0.11,
+          "terminalShare": 0.43682864517430425,
+          "g": 0.03,
+          "incrementalROIC": 0.15
+        },
+        "valuationModelAsOf": "2026-11-18",
+        "valuationForecastVintage": "2026-10-15",
+        "low1": 661.28,
+        "high1": 824.64,
+        "low2": 393.45,
+        "high2": 1442.41
+      },
+      "valuationZOperatingAsOf": "2026-11-19",
+      "valuationScope": {
+        "baseAndH": "FY2027经营平推更新",
+        "Z": "旧熊牛美元情景沿用，仅换汇",
+        "cashSharesTiming": "仍为旧模型，实际190亿美元回购尚未计入",
+        "fullChecklistPassed": false
+      },
+      "security": {
+        "type": "ordinary-share",
+        "listing": "NASDAQ MU",
+        "currency": "USD",
+        "unitsPerOrdinaryShare": 1,
+        "displayCurrency": "EUR",
+        "displayDescription": "普通股欧元参考等值，不是TR实际执行价"
+      }
     },
     {
       "name": "Apple",

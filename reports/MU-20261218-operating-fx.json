@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-17",
+  "base": "EUR",
+  "quote": "USD",
+  "rate": 1.0711,
+  "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+}

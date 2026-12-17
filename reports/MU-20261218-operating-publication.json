@@ -1,0 +1,28 @@
+{
+  "scope": "User-requested publication of partial operating-reference update, not a fully rolled current-date fair-value valuation.",
+  "USD": {
+    "base": 809.964743576089,
+    "low1": 731.5175552867169,
+    "high1": 910.8296948578384,
+    "low2": 431.531743160169,
+    "high2": 1582.0371435388843
+  },
+  "EUR": {
+    "base": 756.2,
+    "low1": 682.96,
+    "high1": 850.37,
+    "low2": 402.89,
+    "high2": 1477.02
+  },
+  "FX": {
+    "date": "2026-12-17",
+    "base": "EUR",
+    "quote": "USD",
+    "rate": 1.0711,
+    "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  "baseOperatingUpdate": true,
+  "ZUSDUnchanged": true,
+  "fullValuationDateRollComplete": false,
+  "fullChecklistPassed": false
+}

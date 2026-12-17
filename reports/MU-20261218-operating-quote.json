@@ -1,0 +1,27 @@
+{
+  "quote": {
+    "symbol": "MU",
+    "currency": "USD",
+    "price": 794.7501,
+    "marketTime": 1797550500,
+    "session": "post",
+    "source": "Nasdaq last sale",
+    "sourceUrl": "https://api.nasdaq.com/api/quote/MU/info?assetclass=stocks",
+    "timestampType": "Reported last-sale time in America/New_York; minute precision unless seconds supplied",
+    "timestampPrecision": "minute",
+    "sourceReportedRealTime": true,
+    "priority": 70,
+    "regularQuote": {
+      "price": 859.81,
+      "marketTime": 1797541200
+    }
+  },
+  "quoteFx": {
+    "amount": 1.0,
+    "base": "USD",
+    "date": "2026-12-17",
+    "rates": {
+      "EUR": 0.93362
+    }
+  }
+}
