@@ -51,16 +51,6 @@ const SANITY_THRESHOLD = 0.5; // skip if |new-old|/old > 50%
 
 // ---------- helpers ----------
 
-function isInt(v) {
-  return Number.isFinite(v) && Number.isInteger(v);
-}
-
-function formatPriceLikeOriginal(value, original) {
-  const rounded = Math.round(value * 100) / 100;
-  if (isInt(original)) return String(Math.round(rounded));
-  return String(rounded);
-}
-
 // ---------- main ----------
 
 async function main() {
@@ -79,11 +69,16 @@ async function main() {
 
   // 2) Filter to the 6 EU stocks via ticker map
   const codeToPrice = new Map();
+  const observedAt = new Date().toISOString();
   for (const p of positions) {
     const ticker = p.instrument?.ticker;
     const code = TICKER_TO_CODE.get(ticker);
     if (code && Number.isFinite(p.currentPrice) && p.currentPrice > 0) {
-      codeToPrice.set(code, p.currentPrice);
+      if (p.instrument.currency && p.instrument.currency !== 'EUR') {
+        console.warn(`[t212] ${code} SKIP (expected EUR position price)`);
+        continue;
+      }
+      codeToPrice.set(code, {price:p.currentPrice, ticker});
     }
   }
   console.log(`[t212] mapped ${codeToPrice.size}/6 EU stocks`);
@@ -110,8 +105,9 @@ async function main() {
       report.push('  BMW.DE     retained Tradegate EUR quote from update_prices step');
       continue;
     }
-    const newPrice = codeToPrice.get(s.code);
-    if (newPrice == null) continue;
+    const quote = codeToPrice.get(s.code);
+    if (!quote || s.currency !== '€') continue;
+    const newPrice = quote.price;
     const oldPrice = s.price;
     if (oldPrice > 0) {
       const diff = Math.abs(newPrice - oldPrice) / oldPrice;
@@ -121,10 +117,22 @@ async function main() {
         continue;
       }
     }
-    const formatted = formatPriceLikeOriginal(newPrice, oldPrice);
-    const parsedFormatted = isInt(oldPrice) ? parseInt(formatted, 10) : parseFloat(formatted);
+    const parsedFormatted = Math.round(newPrice * 100) / 100;
+    const formatted = String(parsedFormatted);
     report.push(`  ${s.code.padEnd(10)} ${s.name.padEnd(10)} ${String(oldPrice).padEnd(10)} → ${formatted} (t212)`);
-    if (!DRY_RUN) s.price = parsedFormatted;
+    if (!DRY_RUN) {
+      s.price = parsedFormatted;
+      s.priceAsOf = null; // Positions API supplies no exchange timestamp.
+      s.priceObservedAt = observedAt;
+      s.priceSource = 'Trading 212 EUR position price';
+      s.priceSourceUrl = T212_BASE + '/equity/positions';
+      s.priceTimestampType = 'API retrieval time; exchange quote time not provided';
+      s.priceTimestampPrecision = 'unknown';
+      s.priceSession = 'unknown';
+      s.priceNative = {symbol:quote.ticker, currency:'EUR', price:quote.price};
+      s.priceFx = {from:'EUR',to:'EUR',rate:1,date:null,source:'Same currency; no conversion'};
+      delete s.priceRegularQuote;
+    }
     updated++;
   }
 

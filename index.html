@@ -229,6 +229,8 @@
   tbody tr:last-child td{border-bottom:none;}
   tbody tr:hover{background:var(--row-hover);}
   td.num{text-align:right;font-family:"SF Mono",Consolas,monospace;font-size:13px;font-feature-settings:"tnum" 1;}
+  .price-time{font-size:11px;line-height:1.45;color:var(--muted);margin-top:3px;white-space:nowrap;}
+  .price-time time{display:block;font-variant-numeric:tabular-nums;}
 
   .stock-cell .name{font-weight:600;color:var(--text);font-size:14px;}
   .stock-cell .code{font-size:11px;color:var(--muted);font-family:"SF Mono",Consolas,monospace;display:flex;align-items:center;gap:4px;}
@@ -1402,6 +1404,22 @@ function render(){
   bindEvents();
 }
 
+// Show the timestamp of this price, never the overall cloud-data save time.
+function priceTimeHTML(s){
+  const quoted = typeof s.priceAsOf === 'string' && /^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:\d{2})$/.test(s.priceAsOf) && Number.isFinite(Date.parse(s.priceAsOf));
+  const raw = quoted ? s.priceAsOf : s.priceObservedAt;
+  const ms = typeof raw === 'string' && /^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:\d{2})$/.test(raw) ? Date.parse(raw) : NaN;
+  if(!Number.isFinite(ms)) return '<div class="price-time">暂无报价时间</div>';
+  const parts = Object.fromEntries(new Intl.DateTimeFormat('zh-CN', {
+    timeZone:'Asia/Shanghai', year:'numeric', month:'2-digit', day:'2-digit',
+    hour:'2-digit', minute:'2-digit', hourCycle:'h23'
+  }).formatToParts(ms).filter(p=>p.type!=='literal').map(p=>[p.type,p.value]));
+  const date = `${parts.month}-${parts.day} ${parts.hour}:${parts.minute}`;
+  const label = s.priceSource === 'Manual entry' ? '手动更新' : quoted ? '报价更新' : '获取时间';
+  const detail = `${parts.year}-${date} 北京时间；${s.priceSource || '行情来源未记录'}${quoted ? '' : '；来源未提供成交时间'}`;
+  return `<div class="price-time" title="${escapeHtml(detail)}">${label} · 北京时间<time datetime="${escapeHtml(raw)}">${date}</time></div>`;
+}
+
 function stockRowHTML(s){
   const status = judge(s);
   const gp = gapPct(s);
@@ -1469,6 +1487,7 @@ function stockRowHTML(s){
       </td>
       <td class="num">
         <input class="ie price" data-f="price" data-code="${escapeHtml(s.code)}" type="text" inputmode="decimal" value="${s.price}" title="现价">
+        ${priceTimeHTML(s)}
       </td>
       <td class="num"><span class="gap ${status}">${arrow} ${gpStr}</span></td>
       <td><span class="pill ${status}">${judgeLabel(status)}</span></td>
@@ -1566,6 +1585,12 @@ function bindEvents(){
       }
       if(!validBound(v)){ render(); return; }
       s[f] = v;
+      if(f === 'price'){
+        // A manual price must not inherit the previous market quote's timestamp.
+        Object.keys(s).filter(k=>k.startsWith('price') && k!=='price' && k!=='priceUnit').forEach(k=>delete s[k]);
+        s.priceSource = 'Manual entry';
+        s.priceObservedAt = new Date().toISOString();
+      }
       // 双估值各自内部保 low ≤ high
       if(f === 'low1'  && v > s.high1){ s.high1 = v; }
       if(f === 'high1' && v < s.low1 ){ s.low1  = v; }

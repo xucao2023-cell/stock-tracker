@@ -66,7 +66,7 @@ function toYahooCode(code) {
   if (/^[A-Za-z.]+\.US$/.test(code)) {
     return code.replace(/\.US$/i, '');
   }
-  return code;
+  return code === 'AMS.AS' ? 'ASML.AS' : code;
 }
 
 function classifyMarket(code) {
@@ -80,27 +80,6 @@ function classifyMarket(code) {
   const isUS = /^[A-Za-z.]+(\.US)?$/.test(c) && !/\.(DE|PA|L|AS|NL|IT|ES|CH)$/i.test(c);
   if (isA || isHK || isUS) return 'tencent';
   return 'yahoo';
-}
-
-function isInt(v) {
-  return Number.isFinite(v) && Number.isInteger(v);
-}
-
-// Format a price preserving the original JSON integer-vs-float shape, and
-// rounding to at most 2 decimal places (sub-cent precision is noise).
-//   453         → "453"      (no decimal point)
-//   40.1        → "40.1"     (one decimal place — preserves original shape)
-//   27.62       → "27.62"    (two decimal places)
-//   48.571656   → "48.57"    (FX-converted, capped to 2 decimals)
-function formatPriceLikeOriginal(value, original) {
-  // Always round to ≤2 decimals first (handles FX noise like 48.571656 → 48.57)
-  const rounded = Math.round(value * 100) / 100;
-  if (isInt(original)) {
-    return String(Math.round(rounded));
-  }
-  // For floats, JSON.stringify naturally trims trailing zeros
-  // (e.g. 48.57 not 48.570, but 432.3 not 432.30).
-  return String(rounded);
 }
 
 // FX rate cache: fetch once per (from,to) pair, reuse within a run.
@@ -158,7 +137,7 @@ async function fetchTencentBatch(tencentSymbols) {
     if (/^hk\d{5}$/.test(sym)) {
       const quote = readTencentHkQuote(sym, fields);
       if (quote) out[sym] = quote;
-    } else if (['sh600900', 'sh603195'].includes(sym)) {
+    } else if (/^(sh|sz)\d{6}$/.test(sym)) {
       const quote = readTencentAQuote(sym, fields);
       if (quote) out[sym] = quote;
     } else {
@@ -180,9 +159,10 @@ async function fetchYahooOne(symbol, attempt = 0) {
   if (!res.ok) throw new Error(`Yahoo ${symbol} HTTP ${res.status}`);
   const j = await res.json();
   const r = j?.chart?.result?.[0];
-  const price = r?.meta?.regularMarketPrice;
+  const rawPrice = r?.meta?.regularMarketPrice;
+  const price = r?.meta?.currency === 'GBp' ? rawPrice / 100 : rawPrice;
   const prev  = r?.meta?.chartPreviousClose;
-  const currency = r?.meta?.currency;
+  const currency = r?.meta?.currency === 'GBp' ? 'GBP' : r?.meta?.currency;
   if (!Number.isFinite(price)) throw new Error(`Yahoo ${symbol} no price in response`);
   return { price, prev, currency, symbol: r.meta.symbol, marketTime: r.meta.regularMarketTime };
 }
@@ -315,7 +295,7 @@ async function main() {
           skipped++;
           continue;
         }
-        if (['600900.SH', '603195.SH'].includes(s.code) && !canReplaceAQuote(s, got)) {
+        if (/^\d{6}\.(SH|SZ)$/.test(s.code) && !canReplaceAQuote(s, got)) {
           report.push(`${s.code} SKIP (wrong A-share security/currency or older quote timestamp)`);
           skipped++;
           continue;
@@ -336,6 +316,24 @@ async function main() {
     } else {
       const got = yahooPrices[s.code];
       if (got) {
+        const previousQuote = Date.parse(s.priceAsOf || '');
+        if (!(got.marketTime > 0) || got.marketTime * 1000 > Date.now() + 300000 ||
+            (Number.isFinite(previousQuote) && got.marketTime * 1000 < previousQuote)) {
+          report.push(`${s.code} SKIP (missing, future or older Yahoo quote timestamp)`);
+          skipped++;
+          continue;
+        }
+        if (s.code !== 'BMW.DE' && got.symbol !== toYahooCode(s.code)) {
+          report.push(`${s.code} SKIP (Yahoo security mismatch)`);
+          failed++;
+          continue;
+        }
+        const expectedCurrency = needsFxConversion(s)?.from || ({'€':'EUR','$':'USD','¥':'CNY','HK$':'HKD'}[s.currency]);
+        if (got.currency !== expectedCurrency) {
+          report.push(`${s.code} SKIP (Yahoo currency mismatch)`);
+          failed++;
+          continue;
+        }
         if (s.code === 'WAF.DE') {
           const previousTime = Date.parse(s.priceAsOf || '');
           if (got.symbol !== 'WAF.DE' || got.currency !== 'EUR' || s.currency !== '€' ||
@@ -404,15 +402,14 @@ async function main() {
       }
     }
 
-    const preciseEuroQuote = usStock || s.code.endsWith('.HK') || ['BMW.DE', 'WAF.DE', 'LITE.US', 'LITE', '600900.SH', '603195.SH'].includes(s.code);
-    const formatted = preciseEuroQuote ? String(Math.round(newPrice * 100) / 100) : formatPriceLikeOriginal(newPrice, oldPrice);
-    const parsedFormatted = preciseEuroQuote ? Number(formatted) : (isInt(oldPrice) ? parseInt(formatted, 10) : parseFloat(formatted));
+    const parsedFormatted = Math.round(newPrice * 100) / 100;
+    const formatted = String(parsedFormatted);
     report.push(
       `${s.code.padEnd(10)} ${s.name.padEnd(10)} ${String(oldPrice).padEnd(10)} → ${formatted.padEnd(10)} (${src})`
     );
     if (!DRY_RUN) {
       s.price = parsedFormatted;
-      if (['600900.SH', '603195.SH'].includes(s.code)) {
+      if (/^\d{6}\.(SH|SZ)$/.test(s.code)) {
         const q = tencentPrices[toTencentCode(s.code)];
         s.priceSource = q.source;
         s.priceSourceUrl = q.sourceUrl;
@@ -423,7 +420,7 @@ async function main() {
         s.priceTimestampPrecision = q.timestampPrecision;
         s.priceNative = {symbol:q.symbol,currency:'CNY',price:q.price};
         s.priceFx = {from:'CNY',to:'CNY',rate:1,date:null,source:'Same currency; no conversion'};
-        console.log(`[${s.code === '603195.SH' ? 'gongniu-quote' : 'cypc-quote'}] symbol=${q.symbol} currency=CNY price=${s.price} asof=${s.priceAsOf} source=${q.source}`);
+        console.log(`[${s.code === '603195.SH' ? 'gongniu-quote' : s.code === '600900.SH' ? 'cypc-quote' : 'a-quote'}] symbol=${q.symbol} currency=CNY price=${s.price} asof=${s.priceAsOf} source=${q.source}`);
       }
       if (s.code.endsWith('.HK')) {
         const q = tencentPrices[toTencentCode(s.code)], pair = needsFxConversion(s);
@@ -478,6 +475,20 @@ async function main() {
         s.priceObservedAt = new Date().toISOString();
         s.priceNative = {symbol:q.symbol, isin:q.isin, currency:q.currency, price:q.price};
         s.priceFx = {from:'EUR', to:'EUR', rate:1, date:null, source:'Same currency; no conversion'};
+      }
+      if (!usStock && market === 'yahoo' && !['BMW.DE', 'WAF.DE'].includes(s.code)) {
+        const q = yahooPrices[s.code], pair = needsFxConversion(s);
+        const fx = pair && fxCache.get(`${pair.from}->${pair.to}`);
+        s.priceSource = `Yahoo ${q.symbol} quote` + (pair ? '; Frankfurter/ECB conversion to EUR' : '');
+        s.priceSourceUrl = YAHOO_URL(toYahooCode(s.code));
+        s.priceAsOf = new Date(q.marketTime * 1000).toISOString();
+        s.priceObservedAt = new Date().toISOString();
+        s.priceTimestampType = 'Exchange regular-market quote time';
+        s.priceTimestampPrecision = 'second';
+        s.priceSession = 'regular';
+        s.priceNative = {symbol:q.symbol, currency:q.currency, price:q.price};
+        s.priceFx = pair && fx ? {from:pair.from,to:pair.to,rate:fx.value,date:fx.date,source:FRANKFURTER_URL(pair.from,pair.to)}
+          : {from:q.currency,to:q.currency,rate:1,date:null,source:'Same currency; no conversion'};
       }
       if (!usStock && ['SKHY.US', 'SKHY', 'MRVL.US', 'MRVL', 'LITE.US', 'LITE'].includes(s.code)) {
         const quote = yahooPrices[s.code];
