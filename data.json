@@ -1,12 +1,12 @@
 {
   "app": "stock_tracker_doppio",
   "version": 1,
-  "updatedAt": "2026-12-18T14:21:50.379Z",
+  "updatedAt": "2026-12-18T23:52:55.861Z",
   "stocks": [
     {
       "name": "腾讯控股",
       "code": "00700.HK",
-      "price": 40.64,
+      "price": 40.66,
       "currency": "€",
       "note": "2026-11-18｜2026年三季报后重估",
       "group": "Trade Republic",
@@ -18,7 +18,7 @@
       "priceSource": "Tencent Hong Kong ordinary-share quote; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://qt.gtimg.cn/q=hk00700",
       "priceAsOf": "2026-12-18T08:08:51.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.864Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular",
       "priceTimestampType": "Reported Hong Kong exchange quote time, Asia/Hong_Kong",
       "priceTimestampPrecision": "second",
@@ -31,8 +31,8 @@
       "priceFx": {
         "from": "HKD",
         "to": "EUR",
-        "rate": 0.11918,
-        "date": "2026-12-17",
+        "rate": 0.11923,
+        "date": "2026-12-18",
         "source": "https://api.frankfurter.app/latest?from=HKD&to=EUR"
       },
       "security": {
@@ -131,7 +131,7 @@
       "priceSource": "Tencent Hong Kong ordinary-share quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=hk01810",
       "priceAsOf": "2026-12-18T08:08:49.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular",
       "priceTimestampType": "Reported Hong Kong exchange quote time, Asia/Hong_Kong",
       "priceTimestampPrecision": "second",
@@ -151,7 +151,7 @@
     {
       "name": "E.ON",
       "code": "EOAN.DE",
-      "price": 18.78,
+      "price": 18.83,
       "currency": "€",
       "note": "2026年中报后估值",
       "group": "watch_TR",
@@ -160,17 +160,17 @@
       "low2": 13,
       "high2": 21,
       "memo": "基于26年Q2的估值",
-      "priceSource": "Trading 212 EUR position price",
-      "priceSourceUrl": "https://live.trading212.com/api/v0/equity/positions",
-      "priceAsOf": null,
-      "priceObservedAt": "2026-12-18T14:21:50.377Z",
-      "priceTimestampType": "API retrieval time; exchange quote time not provided",
-      "priceTimestampPrecision": "unknown",
-      "priceSession": "unknown",
+      "priceSource": "Yahoo EOAN.DE quote",
+      "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/EOAN.DE?interval=1d&range=5d",
+      "priceAsOf": "2026-12-18T16:35:14.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
+      "priceTimestampType": "Exchange regular-market quote time",
+      "priceTimestampPrecision": "second",
+      "priceSession": "regular",
       "priceNative": {
-        "symbol": "EOANd_EQ",
+        "symbol": "EOAN.DE",
         "currency": "EUR",
-        "price": 18.782
+        "price": 18.83
       },
       "priceFx": {
         "from": "EUR",
@@ -183,7 +183,7 @@
     {
       "name": "BMW",
       "code": "BMW.DE",
-      "price": 57.82,
+      "price": 58.4,
       "currency": "€",
       "note": "2026-11-04｜2026年中报及11月盈利预警复核",
       "group": "Trade Republic",
@@ -230,8 +230,8 @@
         }
       },
       "valuationCaveat": "低至中低置信：22亿欧元费用代理按100%付现、30%税盾和假设日期折现；裁员增量节约未重复加。历史连续分位、完整Q3与现金拆分未验证。",
-      "priceAsOf": "2026-12-18T14:19:05.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
+      "priceAsOf": "2026-12-18T21:00:00.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceTimestampType": "quote-page-refresh; last-trade timestamp not separately supplied",
       "priceSource": "Tradegate BSX",
       "priceSourceUrl": "https://www.tradegatebsx.com/orderbuch.php?isin=DE0005190003",
@@ -239,7 +239,7 @@
         "symbol": "BMW.DE",
         "isin": "DE0005190003",
         "currency": "EUR",
-        "price": 57.82
+        "price": 58.4
       },
       "priceFx": {
         "from": "EUR",
@@ -252,7 +252,7 @@
     {
       "name": "Airbus",
       "code": "AIR.PA",
-      "price": 196.73,
+      "price": 199.48,
       "currency": "€",
       "note": "2026-10-13｜2026年中报后重估",
       "group": "Trade Republic",
@@ -262,17 +262,17 @@
       "high2": 225,
       "memo": "26年中报和生产公告之后估值",
       "valuationDate": "2026-10-13",
-      "priceSource": "Trading 212 EUR position price",
-      "priceSourceUrl": "https://live.trading212.com/api/v0/equity/positions",
-      "priceAsOf": null,
-      "priceObservedAt": "2026-12-18T14:21:50.377Z",
-      "priceTimestampType": "API retrieval time; exchange quote time not provided",
-      "priceTimestampPrecision": "unknown",
-      "priceSession": "unknown",
+      "priceSource": "Yahoo AIR.PA quote",
+      "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/AIR.PA?interval=1d&range=5d",
+      "priceAsOf": "2026-12-18T16:35:57.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
+      "priceTimestampType": "Exchange regular-market quote time",
+      "priceTimestampPrecision": "second",
+      "priceSession": "regular",
       "priceNative": {
-        "symbol": "AIRd_EQ",
+        "symbol": "AIR.PA",
         "currency": "EUR",
-        "price": 196.73
+        "price": 199.48
       },
       "priceFx": {
         "from": "EUR",
@@ -285,7 +285,7 @@
     {
       "name": "美光科技",
       "code": "MU.US",
-      "price": 751.76,
+      "price": 750.84,
       "currency": "€",
       "note": "2026-12-18｜2027财年一季报后复核",
       "group": "Trade Republic",
@@ -297,27 +297,27 @@
       "valuationDate": "2026-12-18",
       "priceSource": "Yahoo extended-hours chart; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:19:12.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:50:21.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "MU",
         "currency": "USD",
-        "price": 805.2125
+        "price": 803.7
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.93362,
-        "date": "2026-12-17",
+        "rate": 0.93423,
+        "date": "2026-12-18",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 859.81,
+        "price": 806.37,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:00.000Z"
+        "asOf": "2026-12-18T21:00:01.000Z"
       },
       "valuationCenter": 756.2,
       "valuationCurrency": "EUR",
@@ -588,7 +588,7 @@
     {
       "name": "Apple",
       "code": "AAPL.US",
-      "price": 308.04,
+      "price": 315.96,
       "currency": "€",
       "note": "2026-11-03｜2026财年四季报快报后复核",
       "group": "watch_TR",
@@ -648,33 +648,33 @@
       "valuationCaveat": "FY2026Q4未经审计三表快报初评；新10-K、正式指引及财报后共识未全部验证。H为既有美元PE主锚的欧元换算；Z下沿为单倍数压力，严格牛档未验证，上沿留空。个人备注与现价保留。",
       "priceSource": "Yahoo extended-hours chart; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:19:13.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:49:51.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "AAPL",
         "currency": "USD",
-        "price": 329.94
+        "price": 338.2
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.93362,
-        "date": "2026-12-17",
+        "rate": 0.93423,
+        "date": "2026-12-18",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 328.73,
+        "price": 337.76,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:01.000Z"
+        "asOf": "2026-12-18T21:00:00.000Z"
       }
     },
     {
       "name": "onsemi",
       "code": "ON.US",
-      "price": 69.54,
+      "price": 71.66,
       "currency": "$",
       "note": "2026-11-03｜2026年三季报后重估",
       "group": "watch_T212",
@@ -722,15 +722,15 @@
       "valuationCaveat": "H为报告取整后的58–73美元/股合理判断带；Z为已列示熊/牛情景外沿。主锚65.19美元/股，DCF57.12美元/股。Q3完整10-Q中的RPO/采购承诺及两笔收购融资、经济回报尚未全部核验，情景不是股价底线。",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/ON?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T13:43:00.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T21:48:35.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "ON",
         "currency": "USD",
-        "price": 69.54
+        "price": 71.66
       },
       "priceFx": {
         "from": "USD",
@@ -740,15 +740,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 70.8,
+        "price": 71.8,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:00.000Z"
+        "asOf": "2026-12-18T21:00:00.000Z"
       }
     },
     {
       "name": "Vertiv",
       "code": "VRT.US",
-      "price": 188.58,
+      "price": 192.29,
       "currency": "$",
       "note": "2026-10-28｜2026年三季报后估值更新",
       "group": "Trading 212",
@@ -782,15 +782,15 @@
       "valuationCaveat": "仅补齐2026-10-28已采用指引映射下的压力端点；22.23%利润率是自建桥接，非公司2027指引。原22%压力值180.30美元/股统一为22.23%后为182.04美元/股；不混用两套利润。Z上限仍缺可靠牛档；并购、产品利润、历史同期限倍数等缺项沿用原报告。",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/VRT?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:17:39.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:40:06.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "VRT",
         "currency": "USD",
-        "price": 188.58
+        "price": 192.29
       },
       "priceFx": {
         "from": "USD",
@@ -800,9 +800,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 190.33,
+        "price": 191.81,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:02.000Z"
+        "asOf": "2026-12-18T21:00:03.000Z"
       }
     },
     {
@@ -821,7 +821,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh601138",
       "priceAsOf": "2026-12-18T08:14:59.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -854,7 +854,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh600036",
       "priceAsOf": "2026-12-18T08:14:44.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -947,7 +947,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh600900",
       "priceAsOf": "2026-12-18T08:14:43.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -985,7 +985,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh600941",
       "priceAsOf": "2026-12-18T08:14:51.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1018,7 +1018,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sz000333",
       "priceAsOf": "2026-12-18T08:14:48.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1051,7 +1051,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh600660",
       "priceAsOf": "2026-12-18T08:14:46.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.865Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1124,7 +1124,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh600584",
       "priceAsOf": "2026-12-18T08:14:46.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1156,7 +1156,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sz002271",
       "priceAsOf": "2026-12-18T08:14:15.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1189,7 +1189,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sz002463",
       "priceAsOf": "2026-12-18T08:14:42.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1222,7 +1222,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh601021",
       "priceAsOf": "2026-12-18T08:14:40.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1255,7 +1255,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh600066",
       "priceAsOf": "2026-12-18T08:14:51.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1333,7 +1333,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh603195",
       "priceAsOf": "2026-12-18T08:14:37.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.860Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1366,7 +1366,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sz000651",
       "priceAsOf": "2026-12-18T08:14:51.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1390,7 +1390,7 @@
       "high1": 290,
       "low2": 151.67,
       "high2": 403.81,
-      "price": 202.43,
+      "price": 205.3,
       "currency": "$",
       "note": "2026-10-20｜2026财年三季报后重估",
       "memo": "基于26中报更新估值",
@@ -1398,15 +1398,15 @@
       "valuationDate": "2026-10-20",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:11:09.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T22:34:43.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "ADBE",
         "currency": "USD",
-        "price": 202.4323
+        "price": 205.3
       },
       "priceFx": {
         "from": "USD",
@@ -1416,9 +1416,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 202.45,
+        "price": 205.09,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:01.000Z"
+        "asOf": "2026-12-18T21:00:01.000Z"
       }
     },
     {
@@ -1437,7 +1437,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh605499",
       "priceAsOf": "2026-12-18T08:14:54.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1469,7 +1469,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sz002837",
       "priceAsOf": "2026-12-18T08:14:36.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1493,7 +1493,7 @@
       "high1": 501.25,
       "low2": 393.84,
       "high2": 626.57,
-      "price": 412.74,
+      "price": 423.85,
       "currency": "€",
       "note": "2026-10-29｜2027财年一季报后重估",
       "memo": "基于26年中报更新估值",
@@ -1501,27 +1501,27 @@
       "valuationDate": "2026-10-29",
       "priceSource": "Yahoo extended-hours chart; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:19:29.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:50:46.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "MSFT",
         "currency": "USD",
-        "price": 442.0875
+        "price": 453.69
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.93362,
-        "date": "2026-12-17",
+        "rate": 0.93423,
+        "date": "2026-12-18",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 439.2,
+        "price": 452.15,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:01.000Z"
+        "asOf": "2026-12-18T21:00:01.000Z"
       }
     },
     {
@@ -1531,22 +1531,22 @@
       "high1": 175,
       "low2": 97,
       "high2": 224,
-      "price": 79.1,
+      "price": 79.96,
       "currency": "$",
       "note": "2026年二季报后估值",
       "memo": "已经更新呢26年半年报",
       "group": "watch_T212",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:19:53.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:48:04.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "NOW",
         "currency": "USD",
-        "price": 79.1
+        "price": 79.96
       },
       "priceFx": {
         "from": "USD",
@@ -1556,9 +1556,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 79.14,
+        "price": 79.49,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:03.000Z"
+        "asOf": "2026-12-18T21:00:03.000Z"
       }
     },
     {
@@ -1568,7 +1568,7 @@
       "high1": 340,
       "low2": 257,
       "high2": 435,
-      "price": 277.8,
+      "price": 284.3,
       "currency": "$",
       "note": "2026-10-29｜2026年三季报后重估",
       "memo": "26年中报之后修正",
@@ -1576,15 +1576,15 @@
       "valuationDate": "2026-10-29",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:20:07.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:51:27.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "GOOGL",
         "currency": "USD",
-        "price": 277.8
+        "price": 284.2983
       },
       "priceFx": {
         "from": "USD",
@@ -1594,9 +1594,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 279.92,
+        "price": 282.49,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:01.000Z"
+        "asOf": "2026-12-18T21:00:02.000Z"
       }
     },
     {
@@ -1606,30 +1606,30 @@
       "high1": 59,
       "low2": 50,
       "high2": 63,
-      "price": 59.88,
+      "price": 59.91,
       "currency": "€",
       "note": "2026-10-31｜2026年三季度经营公告后复核",
       "memo": "26年半年报后的估值",
       "group": "Trade Republic",
       "valuationDate": "2026-10-31",
-      "priceSource": "Trading 212 EUR position price",
-      "priceSourceUrl": "https://live.trading212.com/api/v0/equity/positions",
-      "priceAsOf": null,
-      "priceObservedAt": "2026-12-18T14:21:50.377Z",
-      "priceTimestampType": "API retrieval time; exchange quote time not provided",
-      "priceTimestampPrecision": "unknown",
-      "priceSession": "unknown",
+      "priceSource": "Yahoo ULVR.L quote; Frankfurter/ECB conversion to EUR",
+      "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/ULVR.L?interval=1d&range=5d",
+      "priceAsOf": "2026-12-18T18:59:43.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceTimestampType": "Exchange regular-market quote time",
+      "priceTimestampPrecision": "second",
+      "priceSession": "regular",
       "priceNative": {
-        "symbol": "UNIAa_EQ",
-        "currency": "EUR",
-        "price": 59.88
+        "symbol": "ULVR.L",
+        "currency": "GBP",
+        "price": 50.11
       },
       "priceFx": {
-        "from": "EUR",
+        "from": "GBP",
         "to": "EUR",
-        "rate": 1,
-        "date": null,
-        "source": "Same currency; no conversion"
+        "rate": 1.1955,
+        "date": "2026-12-18",
+        "source": "https://api.frankfurter.app/latest?from=GBP&to=EUR"
       }
     },
     {
@@ -1639,23 +1639,23 @@
       "high1": 1500,
       "low2": 970,
       "high2": 1660,
-      "price": 1305.3,
+      "price": 1322.6,
       "currency": "€",
       "note": "2026-10-20｜2026年三季报后估值复核",
       "memo": "",
       "group": "Trade Republic",
       "valuationDate": "2026-10-20",
-      "priceSource": "Trading 212 EUR position price",
-      "priceSourceUrl": "https://live.trading212.com/api/v0/equity/positions",
-      "priceAsOf": null,
-      "priceObservedAt": "2026-12-18T14:21:50.377Z",
-      "priceTimestampType": "API retrieval time; exchange quote time not provided",
-      "priceTimestampPrecision": "unknown",
-      "priceSession": "unknown",
+      "priceSource": "Yahoo ASML.AS quote",
+      "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/ASML.AS?interval=1d&range=5d",
+      "priceAsOf": "2026-12-18T16:39:35.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceTimestampType": "Exchange regular-market quote time",
+      "priceTimestampPrecision": "second",
+      "priceSession": "regular",
       "priceNative": {
-        "symbol": "ASMLa_EQ",
+        "symbol": "ASML.AS",
         "currency": "EUR",
-        "price": 1305.3
+        "price": 1322.6
       },
       "priceFx": {
         "from": "EUR",
@@ -1672,23 +1672,23 @@
       "high1": 580,
       "low2": 444,
       "high2": 640,
-      "price": 575.5,
+      "price": 578.2,
       "currency": "€",
       "note": "2026-10-31｜2026年中报＋三季度初步业绩后重估",
       "memo": "",
       "group": "Trade Republic",
       "valuationDate": "2026-10-31",
-      "priceSource": "Trading 212 EUR position price",
-      "priceSourceUrl": "https://live.trading212.com/api/v0/equity/positions",
-      "priceAsOf": null,
-      "priceObservedAt": "2026-12-18T14:21:50.377Z",
-      "priceTimestampType": "API retrieval time; exchange quote time not provided",
-      "priceTimestampPrecision": "unknown",
-      "priceSession": "unknown",
+      "priceSource": "Yahoo MUV2.DE quote",
+      "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/MUV2.DE?interval=1d&range=5d",
+      "priceAsOf": "2026-12-18T16:36:24.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceTimestampType": "Exchange regular-market quote time",
+      "priceTimestampPrecision": "second",
+      "priceSession": "regular",
       "priceNative": {
-        "symbol": "MUV2d_EQ",
+        "symbol": "MUV2.DE",
         "currency": "EUR",
-        "price": 575.5
+        "price": 578.2
       },
       "priceFx": {
         "from": "EUR",
@@ -1701,7 +1701,7 @@
     {
       "name": "Siltronic",
       "code": "WAF.DE",
-      "price": 51.15,
+      "price": 51.85,
       "currency": "€",
       "note": "2026-11-04｜2026年三季报后估值复核",
       "group": "Trade Republic",
@@ -1742,14 +1742,14 @@
       "valuationModel": "reports/WAF-20261104-model.json",
       "priceSource": "Yahoo WAF.DE Xetra ordinary share quote (EUR)",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/WAF.DE?interval=1d&range=5d",
-      "priceAsOf": "2026-12-18T14:03:54.000Z",
+      "priceAsOf": "2026-12-18T16:35:04.000Z",
       "priceTimestampType": "Exchange regular-market quote time",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
       "priceNative": {
         "symbol": "WAF.DE",
         "isin": "DE000WAF3001",
         "currency": "EUR",
-        "price": 51.15
+        "price": 51.85
       },
       "priceFx": {
         "from": "EUR",
@@ -1762,7 +1762,7 @@
     {
       "name": "携程",
       "code": "TCOM.US",
-      "price": 42.29,
+      "price": 42.43,
       "currency": "$",
       "note": "2026-10-14｜2026年二季报后重估",
       "group": "watch_T212",
@@ -1774,15 +1774,15 @@
       "valuationDate": "2026-10-14",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/TCOM?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T13:27:47.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
-      "priceSession": "pre",
-      "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
+      "priceAsOf": "2026-12-18T21:00:01.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "regular",
+      "priceTimestampType": "Regular-market quote time",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "TCOM",
         "currency": "USD",
-        "price": 42.29
+        "price": 42.43
       },
       "priceFx": {
         "from": "USD",
@@ -1792,15 +1792,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 42.27,
+        "price": 42.43,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:00.000Z"
+        "asOf": "2026-12-18T21:00:01.000Z"
       }
     },
     {
       "name": "Cloudflare",
       "code": "NET.US",
-      "price": 371.06,
+      "price": 379.5,
       "currency": "$",
       "note": "2026-10-16｜2026年二季报后估值复核",
       "group": "watch_T212",
@@ -1812,15 +1812,15 @@
       "valuationDate": "2026-10-16",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/NET?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:19:39.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:48:58.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "NET",
         "currency": "USD",
-        "price": 371.06
+        "price": 379.5
       },
       "priceFx": {
         "from": "USD",
@@ -1830,15 +1830,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 366.05,
+        "price": 374.83,
         "currency": "USD",
-        "asOf": "2026-12-17T21:02:54.000Z"
+        "asOf": "2026-12-18T21:04:34.000Z"
       }
     },
     {
       "name": "英伟达",
       "code": "NVDA.US",
-      "price": 127.38,
+      "price": 132.23,
       "currency": "€",
       "note": "2026-10-15｜2027财年二季报后重估",
       "group": "Trade Republic",
@@ -1850,27 +1850,27 @@
       "valuationDate": "2026-10-15",
       "priceSource": "Yahoo extended-hours chart; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:20:37.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:51:54.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "NVDA",
         "currency": "USD",
-        "price": 136.44
+        "price": 141.54
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.93362,
-        "date": "2026-12-17",
+        "rate": 0.93423,
+        "date": "2026-12-18",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 137.77,
+        "price": 141.22,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:00.000Z"
+        "asOf": "2026-12-18T21:00:01.000Z"
       }
     },
     {
@@ -1889,7 +1889,7 @@
       "priceSource": "Tencent A-share native CNY quote",
       "priceSourceUrl": "https://qt.gtimg.cn/q=sh603986",
       "priceAsOf": "2026-12-18T08:14:44.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.866Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
       "priceSession": "regular-close",
       "priceTimestampType": "Reported Tencent quote snapshot time, Asia/Shanghai; not necessarily last-trade time",
       "priceTimestampPrecision": "second",
@@ -1909,7 +1909,7 @@
     {
       "name": "甲骨文",
       "code": "ORCL.US",
-      "price": 119,
+      "price": 120.9,
       "currency": "$",
       "note": "2026-12-15｜2027财年二季报后重估",
       "group": "Trading 212",
@@ -1963,15 +1963,15 @@
       "valuationCaveat": "H/Z是FY2028共识兑现后的条件盈利参照，沿用旧保守股数法，可能重复摊薄；不是保证区间。DCF基准113.84、经营压力45.69美元/股另列。新10-Q未披露，租赁/优先股等暂沿用旧附注；RPO期限与设备经济投入未核完整。",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:20:44.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.867Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:52:04.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "ORCL",
         "currency": "USD",
-        "price": 118.999
+        "price": 120.8961
       },
       "priceFx": {
         "from": "USD",
@@ -1981,9 +1981,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 120.01,
+        "price": 120.46,
         "currency": "USD",
-        "asOf": "2026-12-17T21:04:08.000Z"
+        "asOf": "2026-12-18T21:04:50.000Z"
       },
       "valuationReviewDate": "2026-12-15",
       "valuationModelAsOf": "2026-12-15",
@@ -2029,7 +2029,7 @@
     {
       "name": "Bloom Energy",
       "code": "BE.US",
-      "price": 209.75,
+      "price": 213.25,
       "currency": "$",
       "note": "2026-12-05｜2026年三季报后订单情景复核",
       "group": "watch_T212",
@@ -2041,15 +2041,15 @@
       "valuationDate": "2026-12-05",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/BE?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:20:50.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.867Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:51:47.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "BE",
         "currency": "USD",
-        "price": 209.75
+        "price": 213.2527
       },
       "priceFx": {
         "from": "USD",
@@ -2059,9 +2059,9 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 212.21,
+        "price": 212.87,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:02.000Z"
+        "asOf": "2026-12-18T21:00:03.000Z"
       },
       "valuationReviewDate": "2026-12-05",
       "valuationRangesAsOf": "2026-10-24",
@@ -2190,7 +2190,7 @@
     {
       "name": "SK海力士",
       "code": "SKHY.US",
-      "price": 129.43,
+      "price": 132.1,
       "currency": "$",
       "note": "2026-11-02｜2026年三季度初步业绩后情景复核",
       "group": "Trading 212",
@@ -2201,7 +2201,7 @@
       "memo": "",
       "valuationDate": "2026-11-02",
       "priceUnit": "USD/ADS",
-      "priceAsOf": "2026-12-18T14:20:49.000Z",
+      "priceAsOf": "2026-12-18T23:51:27.000Z",
       "priceSource": "Yahoo extended-hours chart",
       "valuationHorizon": 6,
       "valuationScenarios": {
@@ -2228,14 +2228,14 @@
       "valuationCaveat": "H为六年路径、12.5%折现率下的10—12倍核心带；Z为四年10倍至八年12倍的情景外沿。四年路径仍假设前三年高利润兑现，区间不构成价格保证。",
       "valuationHorizonLabel": "H：6年10—12倍；Z：4年10倍—8年12倍",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/SKHY?interval=1m&range=1d&includePrePost=true",
-      "priceObservedAt": "2026-12-18T14:21:38.867Z",
-      "priceSession": "pre",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "SKHY",
         "currency": "USD",
-        "price": 129.4308
+        "price": 132.1
       },
       "priceFx": {
         "from": "USD",
@@ -2245,15 +2245,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 136.82,
+        "price": 132.26,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:00.000Z"
+        "asOf": "2026-12-18T21:00:00.000Z"
       }
     },
     {
       "name": "英特尔",
       "code": "INTC.US",
-      "price": 53.39,
+      "price": 54.89,
       "currency": "€",
       "note": "2026-10-30｜2026年三季报后转型重估",
       "group": "watch_TR",
@@ -2265,33 +2265,33 @@
       "valuationDate": "2026-10-30",
       "priceSource": "Yahoo extended-hours chart; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:21:07.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.867Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:52:21.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "INTC",
         "currency": "USD",
-        "price": 57.19
+        "price": 58.75
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.93362,
-        "date": "2026-12-17",
+        "rate": 0.93423,
+        "date": "2026-12-18",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
       "priceRegularQuote": {
-        "price": 58.59,
+        "price": 58.8,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:00.000Z"
+        "asOf": "2026-12-18T21:00:01.000Z"
       }
     },
     {
       "name": "Nebius",
       "code": "NBIS.US",
-      "price": 100.36,
+      "price": 106.39,
       "currency": "$",
       "note": "2026-10-30｜2026年二季报后估值",
       "group": "Trading 212",
@@ -2303,15 +2303,15 @@
       "valuationDate": "2026-10-30",
       "priceSource": "Yahoo extended-hours chart",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/NBIS?interval=1m&range=1d&includePrePost=true",
-      "priceAsOf": "2026-12-18T14:21:07.000Z",
-      "priceObservedAt": "2026-12-18T14:21:38.867Z",
-      "priceSession": "pre",
+      "priceAsOf": "2026-12-18T23:52:15.000Z",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceTimestampPrecision": "second",
       "priceNative": {
         "symbol": "NBIS",
         "currency": "USD",
-        "price": 100.36
+        "price": 106.39
       },
       "priceFx": {
         "from": "USD",
@@ -2321,15 +2321,15 @@
         "source": "Same currency; no conversion"
       },
       "priceRegularQuote": {
-        "price": 102.34,
+        "price": 106.17,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:00.000Z"
+        "asOf": "2026-12-18T21:00:00.000Z"
       }
     },
     {
       "name": "Lumentum",
       "code": "LITE.US",
-      "price": 641.5,
+      "price": 646.4,
       "currency": "€",
       "note": "2026-11-03｜2027财年一季报后独立经营复核",
       "group": "Trade Republic",
@@ -2419,29 +2419,29 @@
       "holdingPlatform": "Trade Republic",
       "holdingStatus": "held",
       "holdingConfirmedDate": "2026-11-04",
-      "priceAsOf": "2026-12-18T14:21:24.000Z",
+      "priceAsOf": "2026-12-18T23:42:04.000Z",
       "priceSource": "Yahoo extended-hours chart; Frankfurter/ECB conversion to EUR",
       "priceSourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/LITE?interval=1m&range=1d&includePrePost=true",
       "priceTimestampType": "Latest available 1-minute interval close; timestamp belongs to chart point",
       "priceNative": {
         "symbol": "LITE",
         "currency": "USD",
-        "price": 687.1055
+        "price": 691.91
       },
       "priceFx": {
         "from": "USD",
         "to": "EUR",
-        "rate": 0.93362,
-        "date": "2026-12-17",
+        "rate": 0.93423,
+        "date": "2026-12-18",
         "source": "https://api.frankfurter.app/latest?from=USD&to=EUR"
       },
-      "priceObservedAt": "2026-12-18T14:21:38.867Z",
-      "priceSession": "pre",
+      "priceObservedAt": "2026-12-18T23:52:55.861Z",
+      "priceSession": "post",
       "priceTimestampPrecision": "second",
       "priceRegularQuote": {
-        "price": 699.42,
+        "price": 691.19,
         "currency": "USD",
-        "asOf": "2026-12-17T21:00:01.000Z"
+        "asOf": "2026-12-18T21:00:01.000Z"
       }
     }
   ],
