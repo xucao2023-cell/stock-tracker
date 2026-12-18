@@ -1404,19 +1404,19 @@ function render(){
   bindEvents();
 }
 
-// Show the timestamp of this price, never the overall cloud-data save time.
+// Show when this stock price was successfully fetched, not its market timestamp.
 function priceTimeHTML(s){
   const quoted = typeof s.priceAsOf === 'string' && /^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:\d{2})$/.test(s.priceAsOf) && Number.isFinite(Date.parse(s.priceAsOf));
-  const raw = quoted ? s.priceAsOf : s.priceObservedAt;
+  const raw = s.priceObservedAt;
   const ms = typeof raw === 'string' && /^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:\d{2})$/.test(raw) ? Date.parse(raw) : NaN;
-  if(!Number.isFinite(ms)) return '<div class="price-time">暂无报价时间</div>';
+  if(!Number.isFinite(ms)) return '<div class="price-time">暂无更新时间</div>';
   const parts = Object.fromEntries(new Intl.DateTimeFormat('zh-CN', {
     timeZone:'Asia/Shanghai', year:'numeric', month:'2-digit', day:'2-digit',
     hour:'2-digit', minute:'2-digit', hourCycle:'h23'
   }).formatToParts(ms).filter(p=>p.type!=='literal').map(p=>[p.type,p.value]));
   const date = `${parts.month}-${parts.day} ${parts.hour}:${parts.minute}`;
-  const label = s.priceSource === 'Manual entry' ? '手动更新' : quoted ? '报价更新' : '获取时间';
-  const detail = `${parts.year}-${date} 北京时间；${s.priceSource || '行情来源未记录'}${quoted ? '' : '；来源未提供成交时间'}`;
+  const label = s.priceSource === 'Manual entry' ? '手动更新' : '更新时间';
+  const detail = `${parts.year}-${date} 北京时间，本站成功更新该股价格；${s.priceSource || '行情来源未记录'}${quoted ? '；原始行情时间：' + new Date(s.priceAsOf).toLocaleString('zh-CN', {timeZone:'Asia/Shanghai',hour12:false}) + ' 北京时间' : '；来源未提供行情时间'}`;
   return `<div class="price-time" title="${escapeHtml(detail)}">${label} · 北京时间<time datetime="${escapeHtml(raw)}">${date}</time></div>`;
 }
 
